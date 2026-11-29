@@ -3063,7 +3063,7 @@ const SANTOS_FIXOS = {
       t: "Nossa Senhora da Medalha Milagrosa",
       rito: RITO.LOCAL, prec: PREC.PRO_ALIQUIBUS_LOCIS,
       s: "Ap 12. Signum magnum apparuit in caelo... Ap 11,19; 12,1-10 • Jo 2,1-11",
-      l: "/2025/11/27-nov-feria-nossa-senhora-da-medalha.html",
+      l: "/2026/11/27-nov-nossa-senhora-da-medalha.html",
       p: { cor: COR.BRANCA, gloria: true, credo: true, prefacio: PREF.BVM, comum: COMUM.PROPRIA }
   }],
   "11-28": [{
@@ -3071,7 +3071,7 @@ const SANTOS_FIXOS = {
       t: "S. Catarina Labouré, virgem",
       rito: RITO.LOCAL, prec: PREC.PRO_ALIQUIBUS_LOCIS,
       s: "Sl 44. Dilexisti justitiam... Eclo 51,1-8; 51,12 • Mt 25,1-13",
-      l: "/2025/11/28-nov-feria-s-catarina-laboure-virgem.html",
+      l: "/2026/11/28-nov-s-catarina-laboure-virgem.html",
       p: { cor: COR.BRANCA, gloria: true, credo: false, prefacio: PREF.COMUM, comum: COMUM.VIRG_1, orProprias: true }
   }],
   "11-29":[{
@@ -3079,14 +3079,14 @@ const SANTOS_FIXOS = {
       t:"Vigília de Santo André",
       rito:null, prec:PREC.VIGILIA_COMUM,
       s:"Mt 4. Dominus secus mare Galilææ... Rm 10,10-18 • Jo 1,35-51",
-      l:"/2025/11/29-nov-vigilia-de-s-andre.html",
+      l:"/2026/11/29-nov-vigilia-de-s-andre.html",
       p: { cor: COR.ROXA, gloria: false, credo: false, _gradual: "gradual", prefacio: PREF.COMUM, comum: COMUM.PROPRIA }
   }, {
       id: "s-saturnino-martir",
       t: "S. Saturnino, mártir",
       rito: RITO.SIMPLEX, prec: PREC.FESTA_SIMPLEX,
       s: "Sl 63. Lætábitur justus in Dómino... 2 Tm 2,8-10; 3,10-12 • Mt 10,26-32",
-      l:"/2025/11/s-saturnino-martir-29-nov.html",
+      l:"/2026/11/s-saturnino-martir-29-nov.html",
       p: { cor: COR.VERMELHA, gloria: true, credo: false, prefacio: PREF.COMUM, comum: COMUM.MART_1_2, orProprias: true }
   }],
   "11-30":[{
@@ -3473,7 +3473,7 @@ function prepararMotorLiturgico(anoParaCalcular) {
         "oitava-ascensao-40": "/2026/05/oitava-da-ascensao-gloria-celeste-e.html",
         "corpus-christi": "/2025/06/19-junho-festa-de-corpus-christi.html",
         "sagrado-coracao": "/2025/06/27-junho-festa-do-sagrado-coracao-de.html",
-        "dom-advento-1": "/2024/12/liturgia-diaria-i-domingo-do-advento.html",
+        "dom-advento-1": "/2026/11/i-domingo-do-advento.html",
         "dom-advento-2": "/2025/12/07-dez-ii-domingo-do-advento.html",
         "dom-advento-3": "/2024/12/liturgia-diaria-iii-domingo-do-advento.html",
         "dom-advento-4": "/2024/12/liturgia-diaria-22-dez.html"
