@@ -1,4 +1,5 @@
 
+
 "use strict";
 // =========================================================
 // O CÉREBRO - MOTOR LITÚRGICO GLOBAL github
@@ -3464,11 +3465,25 @@ function prepararMotorLiturgico(anoParaCalcular) {
 	
 	
 // TODAS AS DATAS MÓVEIS
+    // [LINKS PAIS] - Tabela centralizada para herança dupla (atualizar aqui ao limpar o links.js)
+    const LINKS_PAIS = {
+        "dom-quinquagesima": "/2025/03/liturgia-diaria-02-mar-domingo-da.html",
+        "patrocinio-jose": "/2026/04/patrocinio-de-s-jose-protecao-universal.html",
+        "rogacoes-seg": "/2026/05/litanias-menores-dias-de-rogacoes.html",
+        "oitava-ascensao-40": "/2026/05/oitava-da-ascensao-gloria-celeste-e.html",
+        "corpus-christi": "/2025/06/19-junho-festa-de-corpus-christi.html",
+        "sagrado-coracao": "/2025/06/27-junho-festa-do-sagrado-coracao-de.html",
+        "dom-advento-1": "/2024/12/liturgia-diaria-i-domingo-do-advento.html",
+        "dom-advento-2": "/2025/12/07-dez-ii-domingo-do-advento.html",
+        "dom-advento-3": "/2024/12/liturgia-diaria-iii-domingo-do-advento.html",
+        "dom-advento-4": "/2024/12/liturgia-diaria-22-dez.html"
+    };
+
     addM(dP(-63),{id:"dom-septuagesima", t:"Domingo da Septuagésima", rito:RITO.SEMIDUPLEX, prec:PREC.DOMINGO_II_CLASSE, s:"Sl 17. Circumdederunt me gemitus mortis... 1 Co 9,24-27; 10,1-5 • Mt 20,1-16", l:"/2025/02/liturgia-diaria-16-fev-domingo-da.html", dom:true, p: { cor: COR.ROXA, gloria: false, credo: true, prefacio: PREF.TRINDADE }});
     addM(dP(-56),{id:"dom-sexagesima", t:"Domingo da Sexagésima", rito:RITO.SEMIDUPLEX, prec:PREC.DOMINGO_II_CLASSE, s:"Sl 43. Exsúrge, quare obdórmis, Dómine?... 2 Co 11,19-33; 12,1-9 • Lc 8,4-15", l:"/2025/02/liturgia-diaria-23-fev-domingo-da.html", dom:true, p: { cor: COR.ROXA, gloria: false, credo: true, prefacio: PREF.TRINDADE }});
-    addM(dP(-49),{id:"dom-quinquagesima", t:"Domingo da Quinquagésima", rito:RITO.SEMIDUPLEX, prec:PREC.DOMINGO_II_CLASSE, s:"Sl 30. Esto mihi in Deum protectórem... 1 Co 13,1-13 • Lc 18,31-43", l:"/2025/03/liturgia-diaria-02-mar-domingo-da.html", dom:true, p: { cor: COR.ROXA, gloria: false, credo: true, prefacio: PREF.TRINDADE }});
-    addM(dP(-48),{id:"feria-seg-quinquagesima", t:"Segunda-feira da Quinquagésima", prec:PREC.FERIA_COMUM, s:"Sl 30. Esto mihi in Deum protectórem... 1 Co 13,1-13 • Lc 18,31-43", l:"", p: { cor: COR.ROXA, gloria: false, credo: false, prefacio: PREF.COMUM }});
-    addM(dP(-47),{id:"feria-ter-quinquagesima", t:"Terça-feira da Quinquagésima", prec:PREC.FERIA_COMUM, s:"Sl 30. Esto mihi in Deum protectórem... 1 Co 13,1-13 • Lc 18,31-43", l:"", p: { cor: COR.ROXA, gloria: false, credo: false, prefacio: PREF.COMUM }});
+    addM(dP(-49),{id:"dom-quinquagesima", t:"Domingo da Quinquagésima", rito:RITO.SEMIDUPLEX, prec:PREC.DOMINGO_II_CLASSE, s:"Sl 30. Esto mihi in Deum protectórem... 1 Co 13,1-13 • Lc 18,31-43", l:LINKS_PAIS["dom-quinquagesima"], dom:true, p: { cor: COR.ROXA, gloria: false, credo: true, prefacio: PREF.TRINDADE }});
+    addM(dP(-48),{id:"feria-seg-quinquagesima", linkPai:"dom-quinquagesima", t:"Segunda-feira da Quinquagésima", prec:PREC.FERIA_COMUM, s:"Sl 30. Esto mihi in Deum protectórem... 1 Co 13,1-13 • Lc 18,31-43", l:LINKS_PAIS["dom-quinquagesima"], p: { cor: COR.ROXA, gloria: false, credo: false, prefacio: PREF.COMUM }});
+    addM(dP(-47),{id:"feria-ter-quinquagesima", linkPai:"dom-quinquagesima", t:"Terça-feira da Quinquagésima", prec:PREC.FERIA_COMUM, s:"Sl 30. Esto mihi in Deum protectórem... 1 Co 13,1-13 • Lc 18,31-43", l:LINKS_PAIS["dom-quinquagesima"], p: { cor: COR.ROXA, gloria: false, credo: false, prefacio: PREF.COMUM }});
     addM(dP(-46),{id:"quarta-cinzas", t:"Quarta-feira de Cinzas", prec:PREC.FERIA_PRIVILEGIADA, s:"Sb 11. Miseréris ómnium, Dómine... Jl 2,12-19 • Mt 6,16-21", l:"/2025/03/liturgia-diaria-05-mar-quarta-feira-de.html", p: { cor: COR.ROXA, gloria: false, credo: false, prefacio: PREF.QUARESMA, observacao: "Imposição das Cinzas" }});
     addM(dP(-45),{id:"quinta-pos-cinzas", t:"Quinta-feira depois das Cinzas", prec:PREC.FERIA_MAIOR, s:"Sl 54. Dum clamárem ad Dóminum... Is 38,1-6 • Mt 8,5-13", l:"/2025/03/liturgia-diaria-06-mar-quinta-feira.html", p: { cor: COR.ROXA, gloria: false, credo: false, prefacio: PREF.QUARESMA }});
     addM(dP(-44),{id:"sexta-pos-cinzas", t:"Sexta-feira depois das Cinzas", prec:PREC.FERIA_MAIOR, s:"Sl 29. Audívit Dóminus, et misértus est mihi... Is 58,1-9 • Mt 5,43-48; 6,1-6",l:"/2025/03/liturgia-diaria-07-mar-sexta-feira-da-3.html", p: { cor: COR.ROXA, gloria: false, credo: false, prefacio: PREF.QUARESMA }});
@@ -3529,17 +3544,17 @@ function prepararMotorLiturgico(anoParaCalcular) {
     const introitDP = {2:"Sl 32. Misericordia Domini plena est terra", 3:"Sl 65. Jubilate Deo omnis terra", 4:"Sl 97. Cantate Domino canticum novum", 5:"Is 48. Vocem jucunditatis annuntiate"};
     const leiturasDP = {2:"1 Pd 2,21-25 • Jo 10,11-16", 3:"1 Pd 2,11-19 • Jo 16,16-22", 4:"Tg 1,17-21 • Jo 16,5-14", 5:"Tg 1,22-27 • Jo 16,23-30"};
     for (let i = 2; i <= 5; i++) addM(dP(i * 7), {id:`dom-pos-pascoa-${i}`, t:`${nomesDP[i]} Domingo depois da Páscoa`, rito:RITO.SEMIDUPLEX, prec:PREC.DOMINGO_COMUM, s:introitDP[i] + "... " + leiturasDP[i], l:linksDP[i], dom:true, p: { cor: COR.BRANCA, gloria: true, credo: true, prefacio: PREF.PASCAL }});
-    addM(dP(17), {id:"patrocinio-jose", t:"Patrocínio de S. José (com Oitava)", rito:RITO.DUPLEX_I, prec:PREC.FESTA_I_CLASSE, dom:true, s:"Sl 32. Adjutor, et protector noster est Dominus... Gn 49,22-26 • Lc 3,21-23", l:"/2026/04/patrocinio-de-s-jose-protecao-universal.html", p: { cor: COR.BRANCA, gloria: true, credo: true, prefacio: PREF.SAO_JOSE }});
-    [18,19,20,21,22,23].forEach(n => addM(dP(n), {id:`oitava-jose-${n}`, t:"Na Oitava do Patrocínio de S. José", rito:RITO.SEMIDUPLEX, prec:PREC.INFRA_OCTAVAM, s:"Sl 32. Adjutor, et protector noster est Dominus... Gn 49,22-26 • Lc 3,21-23", l:"", p: { cor: COR.BRANCA, gloria: true, credo: true, prefacio: PREF.SAO_JOSE }}));
-    addM(dP(24), {id:"oitava-jose-dia-8", t:"Dia Oitavo do Patrocínio de S. José", isOitava:true, rito:RITO.DUPLEX_MAJ, prec:PREC.DIA_OITAVA_COMUM, s:"Sl 32. Adjutor, et protector noster est Dominus... Gn 49,22-26 • Lc 3,21-23", l:"", p: { cor: COR.BRANCA, gloria: true, credo: true, prefacio: PREF.SAO_JOSE }});
-    addM(dP(36), {id:"rogacoes-seg", t:"Litanias Menores (Rogações)", isLitania: true, prec:PREC.FERIA_MAIOR, s:"Sl 17. Exaudivit de templo sancto suo... Tg 5,16-20 • Lc 11,5-13", l:"/2026/05/litanias-menores-dias-de-rogacoes.html", p: { cor: COR.ROXA, gloria: false, credo: false, prefacio: PREF.PASCAL, communicantes: "pascal", observacao: "Litanias na Procissão" }});
-    addM(dP(37), {id:"rogacoes-ter", t:"Litanias Menores (Rogações)", isLitania: true, prec:PREC.FERIA_MAIOR, s:"Sl 17. Exaudivit de templo sancto suo... Tg 5,16-20 • Lc 11,5-13", l:"/2026/05/litanias-menores-dias-de-rogacoes.html", p: { cor: COR.ROXA, gloria: false, credo: false, prefacio: PREF.PASCAL, communicantes: "pascal", observacao: "Litanias na Procissão" }});
+    addM(dP(17), {id:"patrocinio-jose", t:"Patrocínio de S. José (com Oitava)", rito:RITO.DUPLEX_I, prec:PREC.FESTA_I_CLASSE, dom:true, s:"Sl 32. Adjutor, et protector noster est Dominus... Gn 49,22-26 • Lc 3,21-23", l:LINKS_PAIS["patrocinio-jose"], p: { cor: COR.BRANCA, gloria: true, credo: true, prefacio: PREF.SAO_JOSE }});
+    [18,19,20,21,22,23].forEach(n => addM(dP(n), {id:`oitava-jose-${n}`, linkPai:"patrocinio-jose", t:"Na Oitava do Patrocínio de S. José", rito:RITO.SEMIDUPLEX, prec:PREC.INFRA_OCTAVAM, s:"Sl 32. Adjutor, et protector noster est Dominus... Gn 49,22-26 • Lc 3,21-23", l:LINKS_PAIS["patrocinio-jose"], p: { cor: COR.BRANCA, gloria: true, credo: true, prefacio: PREF.SAO_JOSE }}));
+    addM(dP(24), {id:"oitava-jose-dia-8", linkPai:"patrocinio-jose", t:"Dia Oitavo do Patrocínio de S. José", isOitava:true, rito:RITO.DUPLEX_MAJ, prec:PREC.DIA_OITAVA_COMUM, s:"Sl 32. Adjutor, et protector noster est Dominus... Gn 49,22-26 • Lc 3,21-23", l:LINKS_PAIS["patrocinio-jose"], p: { cor: COR.BRANCA, gloria: true, credo: true, prefacio: PREF.SAO_JOSE }});
+    addM(dP(36), {id:"rogacoes-seg", t:"Litanias Menores (Rogações)", isLitania: true, prec:PREC.FERIA_MAIOR, s:"Sl 17. Exaudivit de templo sancto suo... Tg 5,16-20 • Lc 11,5-13", l:LINKS_PAIS["rogacoes-seg"], p: { cor: COR.ROXA, gloria: false, credo: false, prefacio: PREF.PASCAL, communicantes: "pascal", observacao: "Litanias na Procissão" }});
+    addM(dP(37), {id:"rogacoes-ter", linkPai:"rogacoes-seg", t:"Litanias Menores (Rogações)", isLitania: true, prec:PREC.FERIA_MAIOR, s:"Sl 17. Exaudivit de templo sancto suo... Tg 5,16-20 • Lc 11,5-13", l:LINKS_PAIS["rogacoes-seg"], p: { cor: COR.ROXA, gloria: false, credo: false, prefacio: PREF.PASCAL, communicantes: "pascal", observacao: "Litanias na Procissão" }});
     addM(dP(38), {id:"vigilia-ascensao", t:"Vigília da Ascensão", isVigAscensao: true, rito:RITO.SEMIDUPLEX, prec:PREC.VIGILIA_COMUM, s:"Is 48. Vocem jucunditatis annuntiate... Ef 4,7-13 • Jo 17,1-11", l:"/2025/05/28-maio-vigilia-da-ascensao-de-nosso.html", p: { cor: COR.BRANCA, gloria: false, credo: false, prefacio: PREF.PASCAL, communicantes: "pascal" }});
-    addM(dP(38), {id:"rogacoes-qua", t:"Litanias Menores (Rogações)", isLitania: true, prec:PREC.FERIA_MAIOR, s:"Sl 17. Exaudivit de templo sancto suo... Tg 5,16-20 • Lc 11,5-13", l:"/2026/05/litanias-menores-dias-de-rogacoes.html", p: { cor: COR.ROXA, gloria: false, credo: false, prefacio: PREF.PASCAL, communicantes: "pascal", observacao: "Litanias na Procissão" }});
+    addM(dP(38), {id:"rogacoes-qua", linkPai:"rogacoes-seg", t:"Litanias Menores (Rogações)", isLitania: true, prec:PREC.FERIA_MAIOR, s:"Sl 17. Exaudivit de templo sancto suo... Tg 5,16-20 • Lc 11,5-13", l:LINKS_PAIS["rogacoes-seg"], p: { cor: COR.ROXA, gloria: false, credo: false, prefacio: PREF.PASCAL, communicantes: "pascal", observacao: "Litanias na Procissão" }});
     addM(dP(39), {id:"ascensao", t:"Ascensão de Nosso Senhor Jesus Cristo (com Oitava)", rito:RITO.DUPLEX_I, prec:PREC.FESTA_I_CLASSE, s:"At 1. Viri Galilæi quid admiramini... At 1,1-11 • Mc 16,14-20", l:"/2025/05/29-maio-ascensao-de-nosso-senhor-jesus.html", p: { cor: COR.BRANCA, gloria: true, credo: true, prefacio: PREF.ASCENSAO, communicantes: "ascensao" }});
-    [40, 41, 43, 44, 45].forEach(n => addM(dP(n), {id:`oitava-ascensao-${n}`, t:"Na Oitava da Ascensão", rito:RITO.SEMIDUPLEX, prec:PREC.INFRA_OCTAVAM_PRIV_3_ORDEM, s:"At 1. Viri Galilæi quid admiramini... At 1,1-11 • Mc 16,14-20", l:"/2026/05/oitava-da-ascensao-gloria-celeste-e.html", p: { cor: COR.BRANCA, gloria: true, credo: true, prefacio: PREF.ASCENSAO, communicantes: "ascensao" }}));
+    [40, 41, 43, 44, 45].forEach(n => addM(dP(n), {id:`oitava-ascensao-${n}`, ...(n !== 40 ? {linkPai:"oitava-ascensao-40"} : {}), t:"Na Oitava da Ascensão", rito:RITO.SEMIDUPLEX, prec:PREC.INFRA_OCTAVAM_PRIV_3_ORDEM, s:"At 1. Viri Galilæi quid admiramini... At 1,1-11 • Mc 16,14-20", l:LINKS_PAIS["oitava-ascensao-40"], p: { cor: COR.BRANCA, gloria: true, credo: true, prefacio: PREF.ASCENSAO, communicantes: "ascensao" }}));
     addM(dP(42), {id:"dom-oitava-ascensao", t:"Domingo dentro da Oitava da Ascensão", rito:RITO.SEMIDUPLEX, prec:PREC.DOMINGO_COMUM, s:"Sl 26. Exaudi Domine vocem meam... 1 Pd 4,7-11 • Jo 15,26-27; 16,1-4", l:"/2025/06/01-junho-domingo-depois-da-ascensao.html", dom:true, p: { cor: COR.BRANCA, gloria: true, credo: true, prefacio: PREF.ASCENSAO, communicantes: "ascensao" }});
-    addM(dP(46), {id:"oitava-ascensao-dia-8", t:"Dia da Oitava da Ascensão", isOitava:true, rito:RITO.DUPLEX_MAJ, prec:PREC.DIA_OITAVA_COMUM, s:"At 1. Viri Galilæi quid admiramini... At 1,1-11 • Mc 16,14-20", l:"/2026/05/oitava-da-ascensao-gloria-celeste-e.html", p: { cor: COR.BRANCA, gloria: true, credo: true, prefacio: PREF.ASCENSAO, communicantes: "ascensao" }});
+    addM(dP(46), {id:"oitava-ascensao-dia-8", linkPai:"oitava-ascensao-40", t:"Dia da Oitava da Ascensão", isOitava:true, rito:RITO.DUPLEX_MAJ, prec:PREC.DIA_OITAVA_COMUM, s:"At 1. Viri Galilæi quid admiramini... At 1,1-11 • Mc 16,14-20", l:LINKS_PAIS["oitava-ascensao-40"], p: { cor: COR.BRANCA, gloria: true, credo: true, prefacio: PREF.ASCENSAO, communicantes: "ascensao" }});
     addM(dP(48), {id:"vigilia-pentecostes", t:"Vigília de Pentecostes", rito:RITO.SEMIDUPLEX, prec:PREC.VIGILIA_MAIOR, s:"[Missa sem Intróito]... At 19,1-8 • Jo 14,15-21", l:"/2025/06/07-junho-vigilia-de-pentecostes.html", p: { cor: COR.ROXA, gloria: true, credo: false, prefacio: PREF.PENTECOSTES, communicantes: "pentecostes", hancIgitur: true, observacao: "6 Profecias · Bênção da Pia · Litanias · Glória (após Litanias)" }});
     addM(dP(49), {id:"pentecostes", t:"Domingo de Pentecostes (com Oitava)", rito:RITO.DUPLEX_I, prec:PREC.DOMINGO_I_CLASSE, s:"Sb 1. Spiritus Domini replevit orbem terrarum... At 2,1-11 • Jo 14,23-31", l:"/2025/06/08-junho-domingo-de-pentecostes.html", dom:true, p: { cor: COR.VERMELHA, gloria: true, credo: true, sequencia: SEQ.VENI, prefacio: PREF.PENTECOSTES, communicantes: "pentecostes", hancIgitur: true }});
     addM(dP(50), {id:"oitava-pentecostes-seg", t:"Segunda-feira da Oitava de Pentecostes", rito:RITO.DUPLEX_I, prec:PREC.FESTA_I_CLASSE, s:"Sl 80. Cibavit eos ex adipe frumenti... At 10,42-48 • Jo 3,16-21", l:"/2025/06/09-junho-2a-feira-de-pentecostes.html", p: { cor: COR.VERMELHA, gloria: true, credo: true, sequencia: SEQ.VENI, prefacio: PREF.PENTECOSTES, communicantes: "pentecostes", hancIgitur: true }});
@@ -3550,14 +3565,14 @@ function prepararMotorLiturgico(anoParaCalcular) {
     addM(dP(55), {id:"temporas-pentecostes-sab", t:"Sábado das Têmporas de Pentecostes", rito:RITO.SEMIDUPLEX, prec:PREC.INFRA_OCTAVAM_PRIV_1_ORDEM, s:"Rm 5. Caritas Dei diffusa est in cordibus nostris... Jl 2,28-32 | Lv 23,9-11; 15-17; 21 | Dt 26,1-11 | Lv 26,3-12 | Dn 3,47-51 | Rm 5,1-5 • Lc 4,38-44", l:"/2025/06/14-junho-sabado-das-temporas-de.html", p: { cor: COR.VERMELHA, gloria: true, credo: true, sequencia: SEQ.VENI, prefacio: PREF.PENTECOSTES, communicantes: "pentecostes", hancIgitur: true, observacao: "Têmporas · 6 Lições" }});
     addM(dP(56), {id:"santissima-trindade", t:"Festa da Santíssima Trindade", rito:RITO.DUPLEX_I, prec:PREC.FESTA_I_CLASSE, dom:true, s:"Tb 12. Benedicta sit sancta Trinitas... Rm 11,33-36 • Mt 28,18-20", l:"/2025/06/15-junho-festa-da-santissima-trindade.html", p: { cor: COR.BRANCA, gloria: true, credo: true, prefacio: PREF.TRINDADE }});
     addM(dP(56), {id:"dom-pentecostes-1", t:"I Domingo depois de Pentecostes", rito:RITO.SEMIDUPLEX, prec:PREC.DOMINGO_COMUM, s:"Sl 12. Dómine, in tua misericórdia sperávi... 1 Jo 4,8-21 • Lc 6,36-42", l:"/2025/06/15-junho-i-domingo-depois-de-pentecostes.html", dom:true, p: { cor: COR.VERDE, gloria: true, credo: true, prefacio: PREF.TRINDADE }});
-    addM(dP(60), {id:"corpus-christi", t:"Festa de Corpus Christi (com Oitava)", rito:RITO.DUPLEX_I, prec:PREC.FESTA_I_CLASSE, s:"Sl 80. Cibavit eos ex adipe frumenti... 1 Co 11,23-29 • Jo 6,55-58", l:"/2025/06/19-junho-festa-de-corpus-christi.html", p: { cor: COR.BRANCA, gloria: true, credo: true, sequencia: SEQ.LAUDA, prefacio: PREF.NATAL }});
-    [61, 62, 64, 65, 66].forEach(n => addM(dP(n), {id:`oitava-corpus-${n}`, t:"Na Oitava de Corpus Christi", rito:RITO.SEMIDUPLEX, prec:PREC.INFRA_OCTAVAM_PRIV_2_ORDEM, s:"Sl 80. Cibavit eos ex adipe frumenti... 1 Co 11,23-29 • Jo 6,55-58", l:"/2025/06/19-junho-festa-de-corpus-christi.html", p: { cor: COR.BRANCA, gloria: true, credo: true, sequencia: SEQ.LAUDA, prefacio: PREF.NATAL }}));
+    addM(dP(60), {id:"corpus-christi", t:"Festa de Corpus Christi (com Oitava)", rito:RITO.DUPLEX_I, prec:PREC.FESTA_I_CLASSE, s:"Sl 80. Cibavit eos ex adipe frumenti... 1 Co 11,23-29 • Jo 6,55-58", l:LINKS_PAIS["corpus-christi"], p: { cor: COR.BRANCA, gloria: true, credo: true, sequencia: SEQ.LAUDA, prefacio: PREF.NATAL }});
+    [61, 62, 64, 65, 66].forEach(n => addM(dP(n), {id:`oitava-corpus-${n}`, linkPai:"corpus-christi", t:"Na Oitava de Corpus Christi", rito:RITO.SEMIDUPLEX, prec:PREC.INFRA_OCTAVAM_PRIV_2_ORDEM, s:"Sl 80. Cibavit eos ex adipe frumenti... 1 Co 11,23-29 • Jo 6,55-58", l:LINKS_PAIS["corpus-christi"], p: { cor: COR.BRANCA, gloria: true, credo: true, sequencia: SEQ.LAUDA, prefacio: PREF.NATAL }}));
     addM(dP(63), {id:"dom-oitava-corpus", t:"2º Domingo depois de Pentecostes (na Oitava de Corpus Christi)", rito:RITO.SEMIDUPLEX, prec:PREC.DOMINGO_COMUM, s:"Sl 17. Factus est Dominus protector meus... 1 Jo 3,13-18 • Lc 14,16-24", l:"/2025/06/22-junho-ii-domingo-de-pentecostes.html", dom:true, p: { cor: COR.BRANCA, gloria: true, credo: true, prefacio: PREF.NATAL }});
-    addM(dP(67), {id:"oitava-corpus-dia-8", t:"Dia da Oitava de Corpus Christi", isOitava:true, rito:RITO.DUPLEX_MAJ, prec:PREC.DIA_OITAVA_COMUM, s:"Sl 80. Cibavit eos ex adipe frumenti... 1 Co 11,23-29 • Jo 6,55-58", l:"/2025/06/19-junho-festa-de-corpus-christi.html", p: { cor: COR.BRANCA, gloria: true, credo: true, sequencia: SEQ.LAUDA, prefacio: PREF.NATAL }});
-    addM(dP(68), {id:"sagrado-coracao", t:"Festa do Sagrado Coração de Jesus (com Oitava)", rito:RITO.DUPLEX_I, prec:PREC.FESTA_I_CLASSE, s:"Sl 32. Cogitationes Cordis ejus... Ef 3,8-12; 14-19 • Jo 19,31-37", l:"/2025/06/27-junho-festa-do-sagrado-coracao-de.html", p: { cor: COR.BRANCA, gloria: true, credo: true, prefacio: PREF.CORACAO }});
-    [69, 71, 72, 73, 74].forEach(n => addM(dP(n), {id:`oitava-coracao-${n}`, t:"Na Oitava do Sagrado Coração", rito:RITO.SEMIDUPLEX, prec:PREC.INFRA_OCTAVAM_PRIV_3_ORDEM, s:"Sl 32. Cogitationes Cordis ejus... Ef 3,8-12; 14-19 • Jo 19,31-37", l:"/2025/06/27-junho-festa-do-sagrado-coracao-de.html", p: { cor: COR.BRANCA, gloria: true, credo: true, prefacio: PREF.CORACAO }}));
+    addM(dP(67), {id:"oitava-corpus-dia-8", linkPai:"corpus-christi", t:"Dia da Oitava de Corpus Christi", isOitava:true, rito:RITO.DUPLEX_MAJ, prec:PREC.DIA_OITAVA_COMUM, s:"Sl 80. Cibavit eos ex adipe frumenti... 1 Co 11,23-29 • Jo 6,55-58", l:LINKS_PAIS["corpus-christi"], p: { cor: COR.BRANCA, gloria: true, credo: true, sequencia: SEQ.LAUDA, prefacio: PREF.NATAL }});
+    addM(dP(68), {id:"sagrado-coracao", t:"Festa do Sagrado Coração de Jesus (com Oitava)", rito:RITO.DUPLEX_I, prec:PREC.FESTA_I_CLASSE, s:"Sl 32. Cogitationes Cordis ejus... Ef 3,8-12; 14-19 • Jo 19,31-37", l:LINKS_PAIS["sagrado-coracao"], p: { cor: COR.BRANCA, gloria: true, credo: true, prefacio: PREF.CORACAO }});
+    [69, 71, 72, 73, 74].forEach(n => addM(dP(n), {id:`oitava-coracao-${n}`, linkPai:"sagrado-coracao", t:"Na Oitava do Sagrado Coração", rito:RITO.SEMIDUPLEX, prec:PREC.INFRA_OCTAVAM_PRIV_3_ORDEM, s:"Sl 32. Cogitationes Cordis ejus... Ef 3,8-12; 14-19 • Jo 19,31-37", l:LINKS_PAIS["sagrado-coracao"], p: { cor: COR.BRANCA, gloria: true, credo: true, prefacio: PREF.CORACAO }}));
     addM(dP(70), {id:"dom-oitava-coracao", t:"3º Domingo depois de Pentecostes (na Oitava do S. Coração)", rito:RITO.SEMIDUPLEX, prec:PREC.DOMINGO_COMUM, s:"Sl 24. Réspice in me et miserére mei... 1 Pd 5,6-11 • Lc 15,1-10", l:"/2026/06/terceiro-domingo-depois-de-pentecostes.html", dom:true, p: { cor: COR.BRANCA, gloria: true, credo: true, prefacio: PREF.CORACAO }});
-    addM(dP(75), {id:"oitava-coracao-dia-8", t:"Dia da Oitava do Sagrado Coração", isOitava:true, rito:RITO.DUPLEX_MAJ, prec:PREC.DIA_OITAVA_COMUM, s:"Sl 32. Cogitationes Cordis ejus... Ef 3,8-12; 14-19 • Jo 19,31-37", l:"/2025/06/27-junho-festa-do-sagrado-coracao-de.html", p: { cor: COR.BRANCA, gloria: true, credo: true, prefacio: PREF.CORACAO }});
+    addM(dP(75), {id:"oitava-coracao-dia-8", linkPai:"sagrado-coracao", t:"Dia da Oitava do Sagrado Coração", isOitava:true, rito:RITO.DUPLEX_MAJ, prec:PREC.DIA_OITAVA_COMUM, s:"Sl 32. Cogitationes Cordis ejus... Ef 3,8-12; 14-19 • Jo 19,31-37", l:LINKS_PAIS["sagrado-coracao"], p: { cor: COR.BRANCA, gloria: true, credo: true, prefacio: PREF.CORACAO }});
 
     // =========================================================
     // [PENTECOSTES LINKS] - LINKS DOS DOMINGOS PÓS-PENTECOSTES
@@ -3617,6 +3632,13 @@ function prepararMotorLiturgico(anoParaCalcular) {
         }
 
         // HERANÇA INTELIGENTE DE LINKS
+        let linkPaiDom = null;
+        if (ehUltimoDom && dom.n !== "XXIV") {
+            linkPaiDom = "dom-pentecostes-XXIV";
+        } else if (numEpiAtual) {
+            linkPaiDom = `dom-epifania-${numEpiAtual}`;
+        }
+
         let linkFinalDom = linksP[dom.n];
         if (!linkFinalDom || linkFinalDom === "/") {
             if (ehUltimoDom) {
@@ -3628,6 +3650,7 @@ function prepararMotorLiturgico(anoParaCalcular) {
 
         addM(domP, {
             id: `dom-pentecostes-${dom.n}`, 
+            ...(linkPaiDom ? { linkPai: linkPaiDom } : {}),
             t: tituloDom, 
             rito: RITO.SEMIDUPLEX, 
             prec: PREC.DOMINGO_COMUM, 
@@ -3652,10 +3675,10 @@ function prepararMotorLiturgico(anoParaCalcular) {
         domAtualEpi.setDate(domAtualEpi.getDate() + 7); numDomEpi++;
     }
 
-    addM(anoState.iAdv, {id:"dom-advento-1", t:"I Domingo do Advento", rito:RITO.SEMIDUPLEX, prec:PREC.DOMINGO_I_CLASSE, s:"Sl 24. Ad te levavi animam meam... Rm 13,11-14 • Lc 21,25-33", l:"/2024/12/liturgia-diaria-i-domingo-do-advento.html", dom:true, p: { cor: COR.ROXA, gloria: false, credo: true, prefacio: PREF.TRINDADE }});
-    addM(anoState.iiAdv, {id:"dom-advento-2", t:"II Domingo do Advento", rito:RITO.SEMIDUPLEX, prec:PREC.DOMINGO_II_CLASSE, s:"Is 30. Populus Sion... Rm 15,4-13 • Mt 11,2-10", l:"/2025/12/07-dez-ii-domingo-do-advento.html", dom:true, p: { cor: COR.ROXA, gloria: false, credo: true, prefacio: PREF.TRINDADE }});
-    addM(anoState.iiiAdv, {id:"dom-advento-3", t:"III Domingo do Advento (Gaudete)", rito:RITO.SEMIDUPLEX, prec:PREC.DOMINGO_II_CLASSE, s:"Fl 4. Gaudete in Domino semper... Fl 4,4-7 • Jo 1,19-28", l:"/2024/12/liturgia-diaria-iii-domingo-do-advento.html", dom:true, p: { cor: COR.ROSA, gloria: false, credo: true, prefacio: PREF.TRINDADE }});
-    addM(anoState.ivAdv, {id:"dom-advento-4", t:"IV Domingo do Advento", rito:RITO.SEMIDUPLEX, prec:PREC.DOMINGO_II_CLASSE, s:"Is 45. Rorate cæli desuper... 1 Co 4,1-5 • Lc 3,1-6", l:"/2024/12/liturgia-diaria-22-dez.html", dom:true, p: { cor: COR.ROXA, gloria: false, credo: true, prefacio: PREF.TRINDADE }});
+    addM(anoState.iAdv, {id:"dom-advento-1", t:"I Domingo do Advento", rito:RITO.SEMIDUPLEX, prec:PREC.DOMINGO_I_CLASSE, s:"Sl 24. Ad te levavi animam meam... Rm 13,11-14 • Lc 21,25-33", l:LINKS_PAIS["dom-advento-1"], dom:true, p: { cor: COR.ROXA, gloria: false, credo: true, prefacio: PREF.TRINDADE }});
+    addM(anoState.iiAdv, {id:"dom-advento-2", t:"II Domingo do Advento", rito:RITO.SEMIDUPLEX, prec:PREC.DOMINGO_II_CLASSE, s:"Is 30. Populus Sion... Rm 15,4-13 • Mt 11,2-10", l:LINKS_PAIS["dom-advento-2"], dom:true, p: { cor: COR.ROXA, gloria: false, credo: true, prefacio: PREF.TRINDADE }});
+    addM(anoState.iiiAdv, {id:"dom-advento-3", t:"III Domingo do Advento (Gaudete)", rito:RITO.SEMIDUPLEX, prec:PREC.DOMINGO_II_CLASSE, s:"Fl 4. Gaudete in Domino semper... Fl 4,4-7 • Jo 1,19-28", l:LINKS_PAIS["dom-advento-3"], dom:true, p: { cor: COR.ROSA, gloria: false, credo: true, prefacio: PREF.TRINDADE }});
+    addM(anoState.ivAdv, {id:"dom-advento-4", t:"IV Domingo do Advento", rito:RITO.SEMIDUPLEX, prec:PREC.DOMINGO_II_CLASSE, s:"Is 45. Rorate cæli desuper... 1 Co 4,1-5 • Lc 3,1-6", l:LINKS_PAIS["dom-advento-4"], dom:true, p: { cor: COR.ROXA, gloria: false, credo: true, prefacio: PREF.TRINDADE }});
 	
 	// ==========================================
     // GERADOR DE FÉRIAS MAIORES DO ADVENTO
@@ -3677,14 +3700,15 @@ function prepararMotorLiturgico(anoParaCalcular) {
             
             const nomesDias = ["Domingo", "Segunda-feira", "Terça-feira", "Quarta-feira", "Quinta-feira", "Sexta-feira", "Sábado"];
             const missasAdvento = {
-                1: { s: "Sl 24. Ad te levavi animam meam... Rm 13,11-14 • Lc 21,25-33", l: "/2024/12/liturgia-diaria-i-domingo-do-advento.html" },
-                2: { s: "Is 30. Populus Sion... Rm 15,4-13 • Mt 11,2-10", l: "/2025/12/07-dez-ii-domingo-do-advento.html" },
-                3: { s: "Fl 4. Gaudete in Domino semper... Fl 4,4-7 • Jo 1,19-28", l: "/2024/12/liturgia-diaria-iii-domingo-do-advento.html" },
-                4: { s: "Is 45. Rorate cæli desuper... 1 Co 4,1-5 • Lc 3,1-6", l: "/2024/12/liturgia-diaria-22-dez.html" }
+                1: { s: "Sl 24. Ad te levavi animam meam... Rm 13,11-14 • Lc 21,25-33", l: LINKS_PAIS["dom-advento-1"] },
+                2: { s: "Is 30. Populus Sion... Rm 15,4-13 • Mt 11,2-10", l: LINKS_PAIS["dom-advento-2"] },
+                3: { s: "Fl 4. Gaudete in Domino semper... Fl 4,4-7 • Jo 1,19-28", l: LINKS_PAIS["dom-advento-3"] },
+                4: { s: "Is 45. Rorate cæli desuper... 1 Co 4,1-5 • Lc 3,1-6", l: LINKS_PAIS["dom-advento-4"] }
             };
 
             addM(new Date(t), {
                 id: `feria-advento-sem${numSemana}-dia${ds}`,
+                linkPai: `dom-advento-${numSemana}`,
                 t: `${nomesDias[ds]} da ${numSemana}ª semana do Advento`,
                 prec: PREC.FERIA_MAIOR,
                 tipo: TIPO.FERIA,
