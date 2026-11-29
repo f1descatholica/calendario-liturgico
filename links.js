@@ -6,7 +6,7 @@ const LINKS = {
   },
   "dom-advento-1": {
     "url": "/2026/11/i-domingo-do-advento.html",
-    "liberar_em": "2026-11-30"
+    "liberar_em": "2026-11-29"
   },
   "s-saturnino-martir": "/2026/11/s-saturnino-martir-29-nov.html",
   "santo-andre-apostolo": {
