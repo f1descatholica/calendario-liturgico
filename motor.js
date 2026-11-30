@@ -1,4 +1,5 @@
 
+
 "use strict";
 // =========================================================
 // O CÉREBRO - MOTOR LITÚRGICO GLOBAL github
@@ -3781,7 +3782,7 @@ function prepararMotorLiturgico(anoParaCalcular) {
 
 function inferirTipo(item) {
     if (item.tipo) return item.tipo;
-    if (item.dom || item.prec === PREC.DOMINGO_I_CLASSE || item.prec === PREC.DOMINGO_II_CLASSE || item.prec === PREC.DOMINGO_COMUM) return TIPO.DOMINGO;
+    if (item.prec === PREC.DOMINGO_I_CLASSE || item.prec === PREC.DOMINGO_II_CLASSE || item.prec === PREC.DOMINGO_COMUM) return TIPO.DOMINGO;
     if (item.isOitava) return TIPO.OITAVA;
     if (item.prec === PREC.SABADO_BVM) return TIPO.SABADO_BVM;
     if (item.prec === PREC.COMEMORACAO_FIXA) return TIPO.COMEMORACAO;
