@@ -1,5 +1,4 @@
 
-
 "use strict";
 // =========================================================
 // O CÉREBRO - MOTOR LITÚRGICO GLOBAL github
@@ -1150,24 +1149,20 @@ const SANTOS_FIXOS = {
 "5-31":[{
       id:"nossa-senhora-rainha",
       t:"Nossa Senhora Rainha",
-      rito:RITO.DUPLEX_II, 
-      prec:PREC.FESTA_II_CLASSE,
+      rito:RITO.LOCAL, 
+      prec:PREC.PRO_ALIQUIBUS_LOCIS,
       s:"Sl 44. Gaudeamus omnes in Domino... Eclo 24,5; 7; 9-11; 30-31 • Lc 1,26-33",
       l:"/2025/05/31-maio-nossa-senhora-rainha.html",
       p: { cor: COR.BRANCA, gloria: true, credo: true, prefacio: PREF.BVM, comum: COMUM.PROPRIA }
   }, {
       id:"santa-petronila",
       t:"S. Petronila, virgem",
-      rito:RITO.SEMIDUPLEX, prec:PREC.FESTA_SEMIDUPLEX,
-      s:"Sl 44. Vultum tuum deprecabuntur omnes divites plebis... 2 Co 10,17-18; 11,1-2 • Mt 25,1-13",
+      prec:PREC.COMEMORACAO_FIXA,
+      s:"Sl 44. Vultum tuum deprecabuntur omnes divites plebis... 1 Co 7,25-34 • Mt 13,44-52",
       l:"",
       p: { cor: COR.BRANCA, gloria: false, credo: false, prefacio: PREF.COMUM, comum: COMUM.VIRG_1 }
-  }],
-
-  // =========================================================
-  // MÊS DE JUNHO
-  // =========================================================
-  "6-1": [{
+  },
+  {
       id:"santa-angela-merici",
       t:"Santa Ângela Merici, virgem",
       rito:RITO.DUPLEX, prec:PREC.FESTA_DUPLEX,
@@ -1175,6 +1170,11 @@ const SANTOS_FIXOS = {
       l:"",
       p: { cor: COR.BRANCA, gloria: true, credo: false, prefacio: PREF.COMUM, comum: COMUM.VIRG_1 }
   }],
+
+  // =========================================================
+  // MÊS DE JUNHO
+  // =========================================================
+
   "6-2": [{
       id:"ss-marcelino-pedro-erasmo",
       t:"Ss. Marcelino, Pedro e Erasmo, mártires",
