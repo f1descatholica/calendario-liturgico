@@ -7,5 +7,9 @@ const LINKS = {
   "santa-bibiana": {
     "url": "/2026/12/02-dez-s-bibiana-virgem-e-martir.html",
     "liberar_em": "2026-12-02"
+  },
+  "s-francisco-xavier": {
+    "url": "/2026/12/03-dez-s-francisco-xavier-confessor.html",
+    "liberar_em": "2026-12-03"
   }
 };
