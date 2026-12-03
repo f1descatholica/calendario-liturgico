@@ -1,5 +1,4 @@
 
-
 "use strict";
 // =========================================================
 // O CÉREBRO - MOTOR LITÚRGICO GLOBAL github
@@ -628,7 +627,7 @@ const SANTOS_FIXOS = {
       t:"S. Francisca Romana, viúva",
       rito:RITO.DUPLEX, prec:PREC.FESTA_DUPLEX,
       s:"Sl 118. Cognóvi, Dómine, quia aéquitas judícia tua... Pr 31,10-31 • Mt 13,44-52",
-      l:"/2026/03/9-mar-francisca-romana-viuva.html",
+      l:"/2026/03/8-mar-francisca-romana-viuva.html",
       p: { cor: COR.BRANCA, gloria: true, credo: false, prefacio: PREF.COMUM, comum: COMUM.NON_VIRG, orProprias: true }
   }],
   "3-10":[{
@@ -2142,7 +2141,7 @@ const SANTOS_FIXOS = {
       t:"Vigília de S. Bartolomeu, apóstolo",
       rito:null, prec:PREC.VIGILIA_COMUM,
       s:"Sl 51. Ego autem sicut oliva... Eclo 44,25-27; 45,2-4; 6-9 • Jo 15,12-16",
-      l:"",
+      l:"/2026/08/23-de-agosto-vigilia-de-sao-bartolomeu.html",
       p: { cor: COR.ROXA, gloria: false, credo: false, _gradual: "gradual", prefacio: PREF.COMUM, comum: "Missa da Vigília" }
   }],
   "8-24":[{
@@ -3095,7 +3094,7 @@ const SANTOS_FIXOS = {
       t:"Santo André, apóstolo",
       rito:RITO.DUPLEX_II, prec:PREC.FESTA_II_CLASSE,
       s:"Mt 4. Dominus secus mare Galilææ... Rm 10,10-18 • Mt 4,18-22",
-      l:"/2025/09/30-nov-s-andre-apostolo.html",
+      l:"/2026/11/30-nov-s-andre-apostolo.html",
       p: { cor: COR.VERMELHA, gloria: true, credo: true, prefacio: PREF.APOSTOLOS, comum: COMUM.PROPRIA }
   }],
 
@@ -3107,7 +3106,7 @@ const SANTOS_FIXOS = {
       t:"Santa Bibiana, virgem e mártir",
       rito:RITO.SEMIDUPLEX, prec:PREC.FESTA_SEMIDUPLEX,
       s:"Sl 118. Me exspectaverunt peccatores... Eclo 51,13-17 • Mt 13,44-52",
-      l:"/2024/12/liturgia-diaria-02-dez-s-bibiana-virgem.html",
+      l:"/2026/12/02-dez-s-bibiana-virgem-e-martir.html",
       p: { cor: COR.VERMELHA, gloria: true, credo: false, prefacio: PREF.COMUM, comum: COMUM.PROPRIA }
   }],
   "12-3": [{
@@ -3115,7 +3114,7 @@ const SANTOS_FIXOS = {
       t:"S. Francisco Xavier, confessor",
       rito:RITO.DUPLEX_MAJ, prec:PREC.FESTA_DUPLEX_MAJ,
       s:"Sl 118. Loquebar de testimoniis tuis... Rm 10,10-18 • Mc 16,15-18",
-      l:"/2024/12/liturgia-diaria-03-dez-s-francisco.html",
+      l:"/2026/12/03-dez-s-francisco-xavier-confessor.html",
       p: { cor: COR.BRANCA, gloria: true, credo: false, prefacio: PREF.COMUM, comum: COMUM.PROPRIA }
   }],
   "12-4": [{
@@ -3153,8 +3152,8 @@ const SANTOS_FIXOS = {
       id:"vigilia-imaculada-conceicao",
       t:"Vigília da Imaculada Conceição",
       prec:PREC.VIGILIA_COMUM,
-      s:"Pr 8. Dominus possedit me... Pr 8,22-35 • Mt 1,1-16",
-      l:"",
+      s:"Sl 65. Veníte, audíte, et narrábo... Eclo 24,23-31 • Mt 1,1-16",
+      l:"/2025/12/vigilia-da-imaculada-conceicao-7-dez.html",
       p: { cor: COR.ROXA, gloria: false, credo: false, prefacio: PREF.COMUM, comum: COMUM.PROPRIA }
   }],
   "12-8": [{
@@ -3185,7 +3184,7 @@ const SANTOS_FIXOS = {
       t:"S. Melquíades, papa e mártir",
       rito:RITO.SIMPLEX, prec:PREC.FESTA_SIMPLEX,
       s:"Jo 21. Si díligis me... 1 Pd 5,1-4; 5,10-11 • Mt 16,13-19",
-      l:"",
+      l:"/2024/12/liturgia-diaria-10-dez-s-melquiades.html",
       p: { cor: COR.VERMELHA, gloria: true, credo: false, prefacio: PREF.COMUM, comum: COMUM.SUM_PONT }
   }],
   "12-11":[{
@@ -3208,7 +3207,7 @@ const SANTOS_FIXOS = {
       t:"Nossa Senhora de Guadalupe",
       rito:RITO.LOCAL, prec:PREC.PRO_ALIQUIBUS_LOCIS,
       s:"Ap 12. Signum magnum apparuit in cælo... Eclo 24,23-31 • Lc 1,39-47",
-      l:"",
+      l:"/2024/12/liturgia-diaria-12122024-festa-de-nossa.html",
       p: { cor: COR.BRANCA, gloria: true, credo: true, prefacio: PREF.BVM, comum: COMUM.PROPRIA }
   }],
   "12-13":[{
@@ -3257,7 +3256,7 @@ const SANTOS_FIXOS = {
       t:"Vigília de S. Tomé, apóstolo",
       rito:null, prec:PREC.VIGILIA_COMUM,
       s:"Sl 51. Ego autem sicut oliva... Ef 2,19-22 • Jo 14,1-7",
-      l:"",
+      l:"/2025/12/20-dez-vigilia-de-sao-tome.html",
       p: { cor: COR.ROXA, gloria: false, credo: false, _gradual: "gradual", prefacio: PREF.COMUM, comum: "Missa da Vigília" }
   }],
   "12-21":[{
