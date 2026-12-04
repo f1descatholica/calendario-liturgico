@@ -11,5 +11,9 @@ const LINKS = {
   "s-francisco-xavier": {
     "url": "/2026/12/03-dez-s-francisco-xavier-confessor.html",
     "liberar_em": "2026-12-03"
+  },
+  "s-pedro-crisologo": {
+    "url": "/2026/12/04-dez-s-pedro-crisologo-bispo.html",
+    "liberar_em": "2026-12-04"
   }
 };
