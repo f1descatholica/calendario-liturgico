@@ -3124,6 +3124,13 @@ const SANTOS_FIXOS = {
       s:"Eclo 15. In medio Ecclesiæ aperuit os ejus... 2 Tm 4,1-8 • Mt 5,13-19",
       l:"/2024/12/liturgia-diaria-04-dez-s-pedro.html",
       p: { cor: COR.BRANCA, gloria: true, credo: true, prefacio: PREF.COMUM, comum: COMUM.DOCT }
+  }, {
+      id:"santa-barbara",
+      t:"Santa Bárbara, virgem e mártir",
+      prec:PREC.COMEMORACAO_FIXA,
+      s:"Sl 118. Loquébar de testimóniis tuis... Eclo 51,1-8; 12 • Mt 25,1-13",
+      l:"/2026/12/4-de-dezembro-santa-barbara-virgem-e.html",
+      p: { cor: COR.VERMELHA, gloria: false, credo: false, prefacio: PREF.COMUM, comum: COMUM.VIRG_MART_1 }
   }],
   "12-5": [{
       id:"s-sabas-abade",
