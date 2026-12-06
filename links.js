@@ -3,5 +3,9 @@ const LINKS = {
   "s-sabas-abade": {
     "url": "/2026/12/05-dez-s-sabas-abade.html",
     "liberar_em": "2026-12-05"
+  },
+  "s-nicolau-bispo": {
+    "url": "/2026/12/06-dez-s-nicolau-bispo-e-confessor.html",
+    "liberar_em": "2026-12-06"
   }
 };
