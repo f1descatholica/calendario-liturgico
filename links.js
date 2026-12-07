@@ -11,5 +11,9 @@ const LINKS = {
   "santo-ambrosio": {
     "url": "/2026/12/07-dez-s-ambrosio-bispo-confessor-e.html",
     "liberar_em": "2026-12-07"
+  },
+  "vigilia-imaculada-conceicao": {
+    "url": "/2026/12/vigilia-da-imaculada-conceicao-7-dez.html",
+    "liberar_em": "2026-12-07"
   }
 };
