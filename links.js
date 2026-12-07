@@ -7,5 +7,9 @@ const LINKS = {
   "s-nicolau-bispo": {
     "url": "/2026/12/06-dez-s-nicolau-bispo-e-confessor.html",
     "liberar_em": "2026-12-06"
+  },
+  "santo-ambrosio": {
+    "url": "/2026/12/07-dez-s-ambrosio-bispo-confessor-e.html",
+    "liberar_em": "2026-12-07"
   }
 };
