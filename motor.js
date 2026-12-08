@@ -3555,9 +3555,9 @@ function prepararMotorLiturgico(anoParaCalcular) {
     [18,19,20,21,22,23].forEach(n => addM(dP(n), {id:`oitava-jose-${n}`, linkPai:"patrocinio-jose", t:"Na Oitava do Patrocínio de S. José", rito:RITO.SEMIDUPLEX, prec:PREC.INFRA_OCTAVAM, s:"Sl 32. Adjutor, et protector noster est Dominus... Gn 49,22-26 • Lc 3,21-23", l:LINKS_PAIS["patrocinio-jose"], p: { cor: COR.BRANCA, gloria: true, credo: true, prefacio: PREF.SAO_JOSE }}));
     addM(dP(24), {id:"oitava-jose-dia-8", linkPai:"patrocinio-jose", t:"Dia Oitavo do Patrocínio de S. José", isOitava:true, rito:RITO.DUPLEX_MAJ, prec:PREC.DIA_OITAVA_COMUM, s:"Sl 32. Adjutor, et protector noster est Dominus... Gn 49,22-26 • Lc 3,21-23", l:LINKS_PAIS["patrocinio-jose"], p: { cor: COR.BRANCA, gloria: true, credo: true, prefacio: PREF.SAO_JOSE }});
     addM(dP(36), {id:"rogacoes-seg", t:"Litanias Menores (Rogações)", isLitania: true, prec:PREC.FERIA_MAIOR, s:"Sl 17. Exaudivit de templo sancto suo... Tg 5,16-20 • Lc 11,5-13", l:LINKS_PAIS["rogacoes-seg"], p: { cor: COR.ROXA, gloria: false, credo: false, prefacio: PREF.PASCAL, communicantes: "pascal", observacao: "Litanias na Procissão" }});
-    addM(dP(37), {id:"rogacoes-ter", linkPai:"rogacoes-seg", t:"Litanias Menores (Rogações)", isLitania: true, prec:PREC.FERIA_MAIOR, s:"Sl 17. Exaudivit de templo sancto suo... Tg 5,16-20 • Lc 11,5-13", l:LINKS_PAIS["rogacoes-seg"], p: { cor: COR.ROXA, gloria: false, credo: false, prefacio: PREF.PASCAL, communicantes: "pascal", observacao: "Litanias na Procissão" }});
+    addM(dP(37), {id:"rogacoes-ter", linkPai:"rogacoes-seg", t:"Litanias Menores (Rogações)", isLitania: true, prec:PREC.FERIA_MAIOR, semUltEvang: true, s:"Sl 17. Exaudivit de templo sancto suo... Tg 5,16-20 • Lc 11,5-13", l:LINKS_PAIS["rogacoes-seg"], p: { cor: COR.ROXA, gloria: false, credo: false, prefacio: PREF.PASCAL, communicantes: "pascal", observacao: "Litanias na Procissão" }});
     addM(dP(38), {id:"vigilia-ascensao", t:"Vigília da Ascensão", isVigAscensao: true, rito:RITO.SEMIDUPLEX, prec:PREC.VIGILIA_COMUM, s:"Is 48. Vocem jucunditatis annuntiate... Ef 4,7-13 • Jo 17,1-11", l:"/2025/05/28-maio-vigilia-da-ascensao-de-nosso.html", p: { cor: COR.BRANCA, gloria: false, credo: false, prefacio: PREF.PASCAL, communicantes: "pascal" }});
-    addM(dP(38), {id:"rogacoes-qua", linkPai:"rogacoes-seg", t:"Litanias Menores (Rogações)", isLitania: true, prec:PREC.FERIA_MAIOR, s:"Sl 17. Exaudivit de templo sancto suo... Tg 5,16-20 • Lc 11,5-13", l:LINKS_PAIS["rogacoes-seg"], p: { cor: COR.ROXA, gloria: false, credo: false, prefacio: PREF.PASCAL, communicantes: "pascal", observacao: "Litanias na Procissão" }});
+    addM(dP(38), {id:"rogacoes-qua", linkPai:"rogacoes-seg", t:"Litanias Menores (Rogações)", isLitania: true, prec:PREC.FERIA_MAIOR, semUltEvang: true, s:"Sl 17. Exaudivit de templo sancto suo... Tg 5,16-20 • Lc 11,5-13", l:LINKS_PAIS["rogacoes-seg"], p: { cor: COR.ROXA, gloria: false, credo: false, prefacio: PREF.PASCAL, communicantes: "pascal", observacao: "Litanias na Procissão" }});
     addM(dP(39), {id:"ascensao", t:"Ascensão de Nosso Senhor Jesus Cristo (com Oitava)", rito:RITO.DUPLEX_I, prec:PREC.FESTA_I_CLASSE, s:"At 1. Viri Galilæi quid admiramini... At 1,1-11 • Mc 16,14-20", l:"/2025/05/29-maio-ascensao-de-nosso-senhor-jesus.html", p: { cor: COR.BRANCA, gloria: true, credo: true, prefacio: PREF.ASCENSAO, communicantes: "ascensao" }});
     [40, 41, 43, 44, 45].forEach(n => addM(dP(n), {id:`oitava-ascensao-${n}`, ...(n !== 40 ? {linkPai:"oitava-ascensao-40"} : {}), t:"Na Oitava da Ascensão", rito:RITO.SEMIDUPLEX, prec:PREC.INFRA_OCTAVAM_PRIV_3_ORDEM, s:"At 1. Viri Galilæi quid admiramini... At 1,1-11 • Mc 16,14-20", l:LINKS_PAIS["oitava-ascensao-40"], p: { cor: COR.BRANCA, gloria: true, credo: true, prefacio: PREF.ASCENSAO, communicantes: "ascensao" }}));
     addM(dP(42), {id:"dom-oitava-ascensao", t:"Domingo dentro da Oitava da Ascensão", rito:RITO.SEMIDUPLEX, prec:PREC.DOMINGO_COMUM, s:"Sl 26. Exaudi Domine vocem meam... 1 Pd 4,7-11 • Jo 15,26-27; 16,1-4", l:"/2025/06/01-junho-domingo-depois-da-ascensao.html", dom:true, p: { cor: COR.BRANCA, gloria: true, credo: true, prefacio: PREF.ASCENSAO, communicantes: "ascensao" }});
@@ -3719,6 +3719,7 @@ function prepararMotorLiturgico(anoParaCalcular) {
                 t: `${nomesDias[ds]} da ${numSemana}ª semana do Advento`,
                 prec: PREC.FERIA_MAIOR,
                 tipo: TIPO.FERIA,
+                semUltEvang: true,
                 s: missasAdvento[numSemana].s,
                 l: missasAdvento[numSemana].l,
                 p: { cor: COR.ROXA, gloria: false, credo: false, prefacio: PREF.COMUM }
@@ -3877,7 +3878,7 @@ function calcularDiaLiturgico(itens) {
     perdedores.forEach(p => {
         if (!p.omitido) {
             p.numCom = numCom++;
-            if (!ultimoEvangelho) {
+            if (!ultimoEvangelho && !p.item.semUltEvang) {
                 const isDomVigFeria = (p.item.tipo === TIPO.DOMINGO) || (p.item.tipo === TIPO.FERIA && (p.item.prec || 0) >= PREC.FERIA_MAIOR) || (p.item.tipo === TIPO.VIGILIA);
                 const isFestaPropria = (p.item.tipo === TIPO.FESTA && p.item.p && (p.item.p.comum === COMUM.PROPRIA || p.item.p.evangelhoProprio === true));
                 if (isDomVigFeria || isFestaPropria) { ultimoEvangelho = p.item.t; }
@@ -3986,7 +3987,7 @@ function obterJejumAbstinencia(t, ano, mes, dia) {
     if (t === dP(48).getTime() || t === dP(52).getTime() || t === dP(54).getTime() || t === dP(55).getTime()) return { texto: "Jej. + Abst.", classe: "jej-abst-total" };
     if (anoState.epochQuaSet && (t === anoState.epochQuaSet || t === anoState.epochSexSet || t === anoState.epochSabSet)) return { texto: "Jej. + Abst.", classe: "jej-abst-total" };
     if (t === anoState.epochQuaAdv || t === anoState.epochSexAdv || t === anoState.epochSabAdv) return { texto: "Jej. + Abst.", classe: "jej-abst-total" };
-    if ((mes === 7 && dia === 14) || (mes === 9 && dia === 31) || (mes === 11 && dia === 24)) return { texto: "Jej. + Abst.", classe: "jej-abst-total" };
+    if ((mes === 9 && dia === 31) || (mes === 11 && dia === 7) || (mes === 11 && dia === 24)) return { texto: "Jej. + Abst.", classe: "jej-abst-total" };
     if (dow === 5) return { texto: "Abst.", classe: "jej-abst-abst" }; return null;
 }
 
