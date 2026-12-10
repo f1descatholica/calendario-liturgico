@@ -15,5 +15,6 @@ const LINKS = {
   "vigilia-imaculada-conceicao": {
     "url": "/2026/12/vigilia-da-imaculada-conceicao-7-dez_0970911316.html",
     "liberar_em": "2026-12-07"
-  }
+  },
+  "imaculada-conceicao": "/2026/12/08-dez-imaculada-conceicao.html"
 };
