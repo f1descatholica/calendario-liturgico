@@ -3,5 +3,9 @@ const LINKS = {
   "s-damaso-i": {
     "url": "/2026/12/11-dez-s-damaso-i-papa-e-confessor.html",
     "liberar_em": "2026-12-11"
+  },
+  "n-sra-guadalupe": {
+    "url": "/2026/12/12-dez-nossa-senhora-de-guadalupe.html",
+    "liberar_em": "2026-12-12"
   }
 };
