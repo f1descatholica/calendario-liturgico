@@ -17,5 +17,9 @@ const LINKS = {
     "liberar_em": "2026-12-07"
   },
   "imaculada-conceicao": "/2026/12/08-dez-imaculada-conceicao.html",
-  "s-melquiades-papa-martir": "/2026/12/10-dez-s-melquiades-papa-e-martir-pedra.html"
+  "s-melquiades-papa-martir": "/2026/12/10-dez-s-melquiades-papa-e-martir-pedra.html",
+  "s-damaso-i": {
+    "url": "/2026/12/11-dez-s-damaso-i-papa-e-confessor.html",
+    "liberar_em": "2026-12-11"
+  }
 };
