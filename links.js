@@ -7,5 +7,9 @@ const LINKS = {
   "n-sra-guadalupe": {
     "url": "/2026/12/12-dez-nossa-senhora-de-guadalupe.html",
     "liberar_em": "2026-12-12"
+  },
+  "dom-advento-3": {
+    "url": "/2026/12/iii-domingo-do-advento-gaudete.html",
+    "liberar_em": "2026-12-14"
   }
 };
