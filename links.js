@@ -11,5 +11,9 @@ const LINKS = {
   "dom-advento-3": {
     "url": "/2026/12/iii-domingo-do-advento-gaudete.html",
     "liberar_em": "2026-12-14"
+  },
+  "santa-luzia": {
+    "url": "/2026/12/13-dez-santa-luzia-virgem-e-martir.html",
+    "liberar_em": "2026-12-13"
   }
 };
