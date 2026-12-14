@@ -1,5 +1,4 @@
 
-
 "use strict";
 // =========================================================
 // O CÉREBRO - MOTOR LITÚRGICO GLOBAL github
@@ -3142,6 +3141,11 @@ const SANTOS_FIXOS = {
       s:"Jo 21. Si díligis me... 1 Pd 5,1-4; 5,10-11 • Mt 16,13-19",
       l:"/2024/12/liturgia-diaria-11-dez-s-damaso-i-papa.html",
       p: { cor: COR.BRANCA, gloria: true, credo: true, prefacio: PREF.BVM, comum: COMUM.SUM_PONT }
+  }, {
+      id:"oitava-imaculada-11",
+      linkPai:"imaculada-conceicao",
+      t:"Na Oitava da Imaculada Conceição",
+      rito:RITO.SEMIDUPLEX, prec:PREC.INFRA_OCTAVAM
   }],
   "12-12":[{
       id:"oitava-imaculada-12",
@@ -3162,7 +3166,12 @@ const SANTOS_FIXOS = {
       rito:RITO.DUPLEX, prec:PREC.FESTA_DUPLEX,
       s:"Sl 44. Dilexisti justitiam... 2 Co 10,17-18; 11,1-2 • Mt 13,44-52",
       l:"/2024/12/liturgia-diaria-13-dezembro-santa-luzia.html",
-      p: { cor: COR.VERMELHA, gloria: true, credo: true, prefacio: PREF.BVM, comum: COMUM.PROPRIA }
+      p: { cor: COR.VERMELHA, gloria: true, credo: true, prefacio: PREF.BVM, comum: COMUM.VIRG_1_1, orProprias: true }
+  }, {
+      id:"oitava-imaculada-13",
+      linkPai:"imaculada-conceicao",
+      t:"Na Oitava da Imaculada Conceição",
+      rito:RITO.SEMIDUPLEX, prec:PREC.INFRA_OCTAVAM
   }],
   "12-14":[{
       id:"oitava-imaculada-14",
@@ -3784,10 +3793,9 @@ function calcularDiaLiturgico(itens) {
             } else if (pPrec === PREC.INFRA_OCTAVAM_PRIV_1_ORDEM) {
                 if (!isFeriaMaior && iTipo !== TIPO.DOMINGO) { if (iTipo === TIPO.OITAVA || iPrec === PREC.SABADO_BVM) omitido = true; }
             } else if (pPrec === PREC.FESTA_II_CLASSE) {
-                if (iTipo === TIPO.OITAVA && iPrec <= PREC.INFRA_OCTAVAM) omitido = true;
                 if (iPrec === PREC.SABADO_BVM) omitido = true;
             } else if (pPrec === PREC.DOMINGO_II_CLASSE) {
-                if (!isFeriaMaior && iPrec <= PREC.INFRA_OCTAVAM && iTipo !== TIPO.DOMINGO) omitido = true;
+                if (!isFeriaMaior && iPrec < PREC.INFRA_OCTAVAM && iTipo !== TIPO.DOMINGO) omitido = true;
                 if (iPrec === PREC.SABADO_BVM) omitido = true;
             } else if (pPrec === PREC.INFRA_OCTAVAM_PRIV_2_ORDEM) {
                 if (!isFeriaMaior && iPrec === PREC.INFRA_OCTAVAM && iTipo !== TIPO.DOMINGO) omitido = true;
@@ -3912,12 +3920,12 @@ function obterCorTempo(t, mes, dia) {
 
 function aplicarHerancaOitava(r, t, ano) {
     const isWithin = (inicioT, dias) => t >= inicioT && t <= inicioT + dias * 86400000;
-    const injetar = (pref) => { r.credo = true; if (!PREFACIOS_PROPRIOS.has(r.prefacio)) r.prefacio = pref; };
+    const injetar = (pref) => { r.credo = true; if (!PREFACIOS_PROPRIOS.has(r.prefacio) || (r.prefacio === PREF.TRINDADE && pref !== PREF.COMUM)) r.prefacio = pref; };
     if (isWithin(anoState.epochNatal, 7)) injetar(PREF.NATAL);
     if (isWithin(new Date(ano, 0, 6).getTime(), 7)) injetar(PREF.EPIFANIA);
     if (isWithin(anoState.epochPascoa, 7)) injetar(PREF.PASCAL);
     if (isWithin(anoState.epochAscensao, 7)) injetar(PREF.ASCENSAO);
-    if (isWithin(anoState.epochPentecostes, 7)) injetar(PREF.PENTECOSTES);
+    if (isWithin(anoState.epochPentecostes, 6)) injetar(PREF.PENTECOSTES);
     if (isWithin(anoState.epochCorpus, 7)) injetar(PREF.COMUM);
     if (isWithin(anoState.epochCoracao, 7)) injetar(PREF.CORACAO);
     if (isWithin(new Date(ano, 7, 15).getTime(), 7)) injetar(PREF.BVM);
