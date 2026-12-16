@@ -15,5 +15,9 @@ const LINKS = {
   "santa-luzia": {
     "url": "/2026/12/13-dez-santa-luzia-virgem-e-martir.html",
     "liberar_em": "2026-12-13"
+  },
+  "temporas-advento-qua": {
+    "url": "/2026/12/quarta-feira-das-temporas-do-advento.html",
+    "liberar_em": "2026-12-17"
   }
 };
