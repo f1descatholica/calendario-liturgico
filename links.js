@@ -19,5 +19,9 @@ const LINKS = {
   "temporas-advento-qua": {
     "url": "/2026/12/quarta-feira-das-temporas-do-advento.html",
     "liberar_em": "2026-12-17"
+  },
+  "s-eusebio-bispo-martir": {
+    "url": "/2026/12/16-dez-s-eusebio-bispo-e-martir.html",
+    "liberar_em": "2026-12-16"
   }
 };
