@@ -23,5 +23,9 @@ const LINKS = {
   "s-eusebio-bispo-martir": {
     "url": "/2026/12/16-dez-s-eusebio-bispo-e-martir.html",
     "liberar_em": "2026-12-16"
+  },
+  "temporas-advento-sex": {
+    "url": "/2026/12/sexta-feira-das-temporas-do-advento.html",
+    "liberar_em": "2026-12-19"
   }
 };
