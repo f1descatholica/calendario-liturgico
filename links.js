@@ -27,5 +27,9 @@ const LINKS = {
   "temporas-advento-sex": {
     "url": "/2026/12/sexta-feira-das-temporas-do-advento.html",
     "liberar_em": "2026-12-19"
+  },
+  "expectacao-parto-nossa-senhora": {
+    "url": "/2026/12/18-dez-expectacao-do-parto-de-nossa.html",
+    "liberar_em": "2026-12-18"
   }
 };
