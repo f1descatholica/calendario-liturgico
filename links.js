@@ -34,6 +34,6 @@ const LINKS = {
   },
   "vigilia-s-tome": {
     "url": "/2026/12/20-dez-vigilia-de-sao-tome.html",
-    "liberar_em": "2026-12-20"
+    "liberar_em": "2026-12-19"
   }
 };
