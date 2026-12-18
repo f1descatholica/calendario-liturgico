@@ -31,5 +31,9 @@ const LINKS = {
   "expectacao-parto-nossa-senhora": {
     "url": "/2026/12/18-dez-expectacao-do-parto-de-nossa.html",
     "liberar_em": "2026-12-18"
+  },
+  "vigilia-s-tome": {
+    "url": "/2026/12/20-dez-vigilia-de-sao-tome.html",
+    "liberar_em": "2026-12-20"
   }
 };
