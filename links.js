@@ -35,5 +35,9 @@ const LINKS = {
   "vigilia-s-tome": {
     "url": "/2026/12/20-dez-vigilia-de-sao-tome.html",
     "liberar_em": "2026-12-19"
+  },
+  "temporas-advento-sab": {
+    "url": "/2026/12/sabado-das-temporas-do-advento.html",
+    "liberar_em": "2026-12-20"
   }
 };
