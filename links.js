@@ -39,5 +39,9 @@ const LINKS = {
   "temporas-advento-sab": {
     "url": "/2026/12/sabado-das-temporas-do-advento.html",
     "liberar_em": "2026-12-19"
+  },
+  "dom-advento-4": {
+    "url": "/2026/12/iv-domingo-do-advento.html",
+    "liberar_em": "2026-12-21"
   }
 };
