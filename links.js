@@ -38,6 +38,6 @@ const LINKS = {
   },
   "temporas-advento-sab": {
     "url": "/2026/12/sabado-das-temporas-do-advento.html",
-    "liberar_em": "2026-12-20"
+    "liberar_em": "2026-12-19"
   }
 };
