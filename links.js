@@ -42,6 +42,6 @@ const LINKS = {
   },
   "dom-advento-4": {
     "url": "/2026/12/iv-domingo-do-advento.html",
-    "liberar_em": "2026-12-21"
+    "liberar_em": "2026-12-20"
   }
 };
