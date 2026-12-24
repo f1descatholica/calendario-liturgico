@@ -47,5 +47,9 @@ const LINKS = {
   "vigilia-natal": {
     "url": "/2026/12/24-dez-vigilia-do-natal.html",
     "liberar_em": "2026-12-24"
+  },
+  "natal-do-senhor": {
+    "url": "/2026/12/25-dez-natividade-de-nosso-senhor-jesus.html",
+    "liberar_em": "2026-12-25"
   }
 };
