@@ -3238,7 +3238,7 @@ const SANTOS_FIXOS = {
       rito:RITO.DUPLEX_I, prec:PREC.FESTA_I_CLASSE,
       s:"Is 9. Puer natus est nobis... Hb 1,1-12 • Jo 1,1-14",
       l:"/2025/12/25-dez-natividade-de-nosso-senhor-jesus.html",
-      p: { cor: COR.BRANCA, gloria: true, credo: true, prefacio: PREF.NATAL, communicantes: "natal", comum: COMUM.PROPRIA, observacao: "3ª Missa (do Dia) · Genuflexão no Et incarnatus est" },
+      p: { cor: COR.BRANCA, gloria: true, credo: true, prefacio: PREF.NATAL, communicantes: "natal", comum: COMUM.PROPRIA, observacao: "3ª Missa (do Dia) · Genuflexão no Et incarnatus est · Últ. Evang.: Epifania (Mt 2,1-12)" },
       missasExtras: [
           {
               id:"natal-missa-noite",
@@ -3259,7 +3259,8 @@ const SANTOS_FIXOS = {
               comemoracoes: [
                   {
                       id:"santa-anastacia",
-                      t:"Santa Anastácia, mártir",
+                      t:"Santa Anastásia, mártir",
+                      s:"Sl 118. Me exspectavérunt peccatóres... Eclo 51,1-8; 12 • Mt 13,44-52",
                       l:"/2025/12/santa-anastasia-martir-25-de-dezembro.html",
                       p: { cor: COR.VERMELHA }
                   }
@@ -3519,7 +3520,7 @@ function prepararMotorLiturgico(anoParaCalcular) {
     addM(dP(-6), {id:"semana-santa-seg", t:"Segunda-feira Santa", prec:PREC.FERIA_PRIVILEGIADA, s:"Sl 34. Iúdica, Dómine, nocéntes me... Is 50,5-10 • Jo 12,1-9", l:"/2025/04/segunda-feira-santa.html", p: { cor: COR.ROXA, gloria: false, credo: false, prefacio: PREF.CRUZ }});
     addM(dP(-5), {id:"semana-santa-ter", t:"Terça-feira Santa", prec:PREC.FERIA_PRIVILEGIADA, s:"Gl 6. Nos autem gloriári opórtet... Jr 11,18-20 • Mc 14,1-72; 15,1-46", l:"/2025/04/terca-feira-santa.html", p: { cor: COR.ROXA, gloria: false, credo: false, prefacio: PREF.CRUZ, observacao: "Paixão (S. Marcos)" }});
     addM(dP(-4), {id:"semana-santa-qua", t:"Quarta-feira Santa", prec:PREC.FERIA_PRIVILEGIADA, s:"Fp 2. In nómine Dómini omne genu flectátur... Is 62,11; 63,1-7 | Is 53,1-12 • Lc 22,39-71; 23,1-53", l:"/2025/04/quarta-feira-santa.html", p: { cor: COR.ROXA, gloria: false, credo: false, flectamus: true, prefacio: PREF.CRUZ, observacao: "Paixão (S. Lucas)" }});
-    addM(dP(-3), {id:"ceia-senhor", t:"Quinta-feira Santa — In Coena Domini", rito:RITO.DUPLEX_I, prec:PREC.FERIA_PRIVILEGIADA, s:"Gl 6. Nos autem gloriári opórtet... 1 Co 11,20-32 • Jo 13,1-15", l:"/2025/04/quinta-feira-santa-na-ceia-do-senhor.html", p: { cor: COR.BRANCA, gloria: true, credo: true, prefacio: PREF.CRUZ, communicantes: "quintafeira", hancIgitur: true, observacao: "Gl. c/ sinos · Ite sem bênção" }});
+    addM(dP(-3), {id:"ceia-senhor", t:"Quinta-feira Santa — In Coena Domini", rito:RITO.DUPLEX_I, prec:PREC.FERIA_PRIVILEGIADA, s:"Gl 6. Nos autem gloriári opórtet... 1 Co 11,20-32 • Jo 13,1-15", l:"/2025/04/quinta-feira-santa-na-ceia-do-senhor.html", p: { cor: COR.BRANCA, gloria: true, credo: false, prefacio: PREF.CRUZ, communicantes: "quintafeira", hancIgitur: true, observacao: "Gl. c/ sinos · Ite sem bênção" }});
     addM(dP(-2), {id:"sexta-santa", t:"Sexta-feira Santa", rito:RITO.DUPLEX_I, prec:PREC.FERIA_PRIVILEGIADA, s:"[Ação Litúrgica]... Os 6,1-6 | Ex 12,1-11 • Jo 18,1-40; 19,1-42", l:"/2025/04/sexta-feira-da-paixao-e-morte-do-senhor.html", p: { cor: COR.PRETA, gloria: false, credo: false, prefacio: null, semConclusao: true, observacao: "Missa dos Pré-Santificados · Paixão (S. João) · Adoração da Cruz" }});
     addM(dP(-1), {id:"vigilia-pascal", t:"Sábado Santo — Vigília Pascal", rito:RITO.SEMIDUPLEX, prec:PREC.FERIA_PRIVILEGIADA, s:"[Fogo Novo, Profecias e Litanias]... Cl 3,1-4 • Mt 28,1-7", l:"/2025/04/sabado-santo-vigilia-pascal.html", p: { cor: COR.BRANCA, gloria: true, credo: false, prefacio: PREF.PASCAL, communicantes: "pascal", hancIgitur: true, observacao: "Fogo Novo · 12 Profecias · Bênção da Pia · Litanias · Gl. c/ sinos · Ite c/ duplo Aleluia" }});
     addM(dP(0),  {id:"dom-pascoa", t:"Domingo da Ressurreição (com Oitava)", rito:RITO.DUPLEX_I, prec:PREC.DOMINGO_I_CLASSE, s:"Sl 138. Resurrexi et adhuc tecum sum... 1 Co 5,7-8 • Mc 16,1-7", l:"/2025/04/domingo-de-pascoa.html", dom:true, p: { cor: COR.BRANCA, gloria: true, credo: true, sequencia: SEQ.VICTIMAE, prefacio: PREF.PASCAL, hancIgitur: true, communicantes: "pascal", observacao: "Ite com duplo Aleluia" }});
@@ -4063,7 +4064,11 @@ function calcularRubricas(base, t, ano, prec) {
     let r = aplicarHerancaOitava(Object.assign({}, base), t, ano);
     const emSeptuagesima = t >= anoState.epochSeptuagesima && t < anoState.epochSabadoSanto, emCinzas = t >= anoState.epochCinzas && t < anoState.epochSabadoSanto, emPascoa = t >= anoState.epochPascoa && t < anoState.epochFimOitPent, emAdvento = t >= anoState.iAdv.getTime() && t < anoState.epochNatal;
     const isFeriaOuVigilia = prec === PREC.FERIA_MAIOR || prec === PREC.FERIA_COMUM || prec === PREC.VIGILIA_COMUM || prec === PREC.VIGILIA_MAIOR || prec === PREC.FERIA_PRIVILEGIADA;
-    r._gradual = r._gradual || (t === anoState.epochQuintaSanta ? "gradual" : (t === anoState.epochSabadoSanto ? "aleluia_trato" : (emSeptuagesima ? (r.tratoproprio ? "trato_proprio" : "trato") : (emAdvento ? (isFeriaOuVigilia ? "gradual" : "aleluia") : (t === dP(48).getTime() ? "trato" : (emPascoa ? "duplo" : "gradual"))))));
+    const dataT = new Date(t);
+    const isTemporasSet = anoState.epochQuaSet && isFeriaOuVigilia && (t === anoState.epochQuaSet || t === anoState.epochSexSet || t === anoState.epochSabSet);
+    const isVigiliaSemAleluia = (prec === PREC.VIGILIA_COMUM || prec === PREC.VIGILIA_MAIOR) && !(dataT.getMonth() === 0 && dataT.getDate() === 5);
+    const isSemAleluia = r.prefacio === PREF.DEFUNTOS || isTemporasSet || isVigiliaSemAleluia;
+    r._gradual = r._gradual || (t === anoState.epochQuintaSanta ? "gradual" : (t === anoState.epochSabadoSanto ? "aleluia_trato" : (emSeptuagesima ? (r.tratoproprio ? "trato_proprio" : "trato") : (emAdvento ? (isFeriaOuVigilia ? "gradual" : "aleluia") : (t === dP(48).getTime() ? "trato" : (emPascoa ? "duplo" : (isSemAleluia ? "gradual" : "gradual_aleluia")))))));
     if (!PREFACIOS_PROPRIOS.has(r.prefacio) && prefacioBase === PREF.COMUM) {
         if (emCinzas) r.prefacio = PREF.QUARESMA; if (emPascoa) r.prefacio = PREF.PASCAL; if (t === anoState.epochAscensao || (t > anoState.epochAscensao && t < dP(48).getTime())) r.prefacio = PREF.ASCENSAO; if (t >= anoState.epochPentecostes && t < anoState.epochFimOitPent) r.prefacio = PREF.PENTECOSTES;
     }
