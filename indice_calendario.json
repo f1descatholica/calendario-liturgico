@@ -1,5 +1,11 @@
 [
 
+{"id": "natal-missa-noite", "t": "Missa da Noite (Meia-noite)", "data": "12-25"},
+{"id": "natal-missa-aurora", "t": "Missa da Aurora", "data": "12-25"},
+{"id": "santa-anastacia", "t": "Santa Anastácia, mártir", "data": "12-25"},
+{"id": "fieis-defuntos-missa-2", "t": "Missa de Aniversário dos Defuntos", "data": "11-2"},
+{"id": "fieis-defuntos-missa-3", "t": "Missa Cotidiana dos Defuntos", "data": "11-2"},
+
 {"id": "oitava-imaculada-11", "t": "Na Oitava da Imaculada Conceição", "data": "12-11"},
 {"id": "oitava-imaculada-13", "t": "Na Oitava da Imaculada Conceição", "data": "12-13"},
 
@@ -270,7 +276,6 @@
   {"id": "santa-joana-francisca-chantal", "t": "S. Joana Francisca de Chantal, viúva", "data": "8-21"},
   {"id": "oitava-assuncao-21", "t": "Na Oitava da Assunção de Nossa Senhora", "data": "8-21"},
   {"id": "imaculado-coracao-maria", "t": "Imaculado Coração de Maria", "data": "8-22"},
-  {"id": "oitava-assuncao-dia-8", "t": "Oitava da Assunção de Nossa Senhora", "data": "8-22"},
   {"id": "ss-timoteo-hipolito-sinforiano", "t": "Ss. Timóteo, Hipólito e Sinforiano, mártires", "data": "8-22"},
   {"id": "s-filipe-benicio", "t": "S. Filipe Benício, confessor", "data": "8-23"},
   {"id": "vigilia-s-bartolomeu", "t": "Vigília de S. Bartolomeu, apóstolo", "data": "8-23"},
