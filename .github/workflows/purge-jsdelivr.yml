@@ -1,0 +1,20 @@
+name: Purge jsDelivr cache
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - "motor.js"
+  workflow_dispatch:
+
+jobs:
+  purge:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Aguardar sincronizacao com o jsDelivr
+        run: sleep 90
+
+      - name: Limpar cache do motor.js no jsDelivr
+        run: |
+          curl -fsS "https://purge.jsdelivr.net/gh/f1descatholica/calendario-liturgico@main/motor.js"
+          echo ""
