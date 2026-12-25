@@ -2728,7 +2728,27 @@ const SANTOS_FIXOS = {
       rito:RITO.DUPLEX, prec:PREC.FESTA_DUPLEX,
       s:"4 Esd 2. Requiem æternam dona eis Domine... 1 Co 15,51-57 • Jo 5,25-29",
       l:"/2026/11/03-nov-dia-de-finados.html",
-      p: { cor: COR.PRETA, gloria: false, credo: false, sequencia: SEQ.DIES_IRAE, prefacio: PREF.DEFUNTOS, comum: COMUM.PROPRIA, observacao: "3 Missas permitidas" }
+      p: { cor: COR.PRETA, gloria: false, credo: false, sequencia: SEQ.DIES_IRAE, prefacio: PREF.DEFUNTOS, comum: COMUM.PROPRIA, observacao: "1ª Missa (Principal)" },
+      missasExtras: [
+          {
+              id:"fieis-defuntos-missa-2",
+              linkPai:"fieis-defuntos",
+              badge:"2ª Missa",
+              t:"Missa de Aniversário dos Defuntos",
+              s:"4 Esd 2. Requiem æternam dona eis Domine... 2 Mac 12,43-46 • Jo 6,37-40",
+              l:"/2026/11/03-nov-dia-de-finados.html",
+              p: { cor: COR.PRETA }
+          },
+          {
+              id:"fieis-defuntos-missa-3",
+              linkPai:"fieis-defuntos",
+              badge:"3ª Missa",
+              t:"Missa Cotidiana dos Defuntos",
+              s:"4 Esd 2. Requiem æternam dona eis Domine... Ap 14,13 • Jo 6,51-55",
+              l:"/2026/11/03-nov-dia-de-finados.html",
+              p: { cor: COR.PRETA }
+          }
+      ]
   }],
   "11-3": [{
       id:"na-oitava-todos-santos-1",
@@ -3218,7 +3238,35 @@ const SANTOS_FIXOS = {
       rito:RITO.DUPLEX_I, prec:PREC.FESTA_I_CLASSE,
       s:"Is 9. Puer natus est nobis... Hb 1,1-12 • Jo 1,1-14",
       l:"/2025/12/25-dez-natividade-de-nosso-senhor-jesus.html",
-      p: { cor: COR.BRANCA, gloria: true, credo: true, prefacio: PREF.NATAL, communicantes: "natal", comum: COMUM.PROPRIA, observacao: "Genuflexão no Et incarnatus est; 3 Missas permitidas" }
+      p: { cor: COR.BRANCA, gloria: true, credo: true, prefacio: PREF.NATAL, communicantes: "natal", comum: COMUM.PROPRIA, observacao: "3ª Missa (do Dia) · Genuflexão no Et incarnatus est" },
+      missasExtras: [
+          {
+              id:"natal-missa-noite",
+              linkPai:"natal-do-senhor",
+              badge:"1ª Missa",
+              t:"Missa da Noite (Meia-noite)",
+              s:"Sl 2. Dóminus dixit ad me... Tt 2,11-15 • Lc 2,1-14",
+              l:"/2025/12/25-dez-natividade-de-nosso-senhor-jesus.html",
+              p: { cor: COR.BRANCA }
+          },
+          {
+              id:"natal-missa-aurora",
+              linkPai:"natal-do-senhor",
+              badge:"2ª Missa",
+              t:"Missa da Aurora",
+              s:"Is 9. Lux fulgébit super nos... Tt 3,4-7 • Lc 2,15-20",
+              l:"/2025/12/25-dez-natividade-de-nosso-senhor-jesus.html",
+              comemoracoes: [
+                  {
+                      id:"santa-anastacia",
+                      t:"Santa Anastácia, mártir",
+                      l:"/2025/12/santa-anastasia-martir-25-de-dezembro.html",
+                      p: { cor: COR.VERMELHA }
+                  }
+              ],
+              p: { cor: COR.BRANCA }
+          }
+      ]
   }],
   "12-26":[{
       id:"santo-estevao-protomartir",
