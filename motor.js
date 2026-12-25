@@ -3145,7 +3145,7 @@ const SANTOS_FIXOS = {
       t:"S. Dâmaso I, papa e confessor",
       rito:RITO.SEMIDUPLEX, prec:PREC.FESTA_SEMIDUPLEX,
       s:"Jo 21. Si díligis me... 1 Pd 5,1-4; 5,10-11 • Mt 16,13-19",
-      l:"/2024/12/liturgia-diaria-11-dez-s-damaso-i-papa.html",
+      l:"/2026/12/11-dez-s-damaso-i-papa-e-confessor.html",
       p: { cor: COR.BRANCA, gloria: true, credo: true, prefacio: PREF.BVM, comum: COMUM.SUM_PONT }
   }, {
       id:"oitava-imaculada-11",
@@ -3163,7 +3163,7 @@ const SANTOS_FIXOS = {
       t:"Nossa Senhora de Guadalupe",
       rito:RITO.LOCAL, prec:PREC.PRO_ALIQUIBUS_LOCIS,
       s:"Ap 12. Signum magnum apparuit in cælo... Eclo 24,23-31 • Lc 1,39-47",
-      l:"/2024/12/liturgia-diaria-12122024-festa-de-nossa.html",
+      l:"/2026/12/12-dez-nossa-senhora-de-guadalupe.html",
       p: { cor: COR.BRANCA, gloria: true, credo: true, prefacio: PREF.BVM, comum: COMUM.PROPRIA }
   }],
   "12-13":[{
@@ -3171,7 +3171,7 @@ const SANTOS_FIXOS = {
       t:"Santa Luzia, virgem e mártir",
       rito:RITO.DUPLEX, prec:PREC.FESTA_DUPLEX,
       s:"Sl 44. Dilexisti justitiam... 2 Co 10,17-18; 11,1-2 • Mt 13,44-52",
-      l:"/2024/12/liturgia-diaria-13-dezembro-santa-luzia.html",
+      l:"/2026/12/13-dez-santa-luzia-virgem-e-martir.html",
       p: { cor: COR.VERMELHA, gloria: true, credo: true, prefacio: PREF.BVM, comum: COMUM.VIRG_1_1, orProprias: true }
   }, {
       id:"oitava-imaculada-13",
@@ -3197,7 +3197,7 @@ const SANTOS_FIXOS = {
       t:"S. Eusébio, bispo e mártir",
       rito:RITO.SEMIDUPLEX, prec:PREC.FESTA_SEMIDUPLEX,
       s:"Dn 3. Sacerdotes Dei benedicite Dominum... 2 Co 1,3-7 • Mt 16,24-27",
-      l:"/2024/12/liturgia-diaria-16122024-comemoracao-de.html",
+      l:"/2026/12/16-dez-s-eusebio-bispo-e-martir.html",
       p: { cor: COR.VERMELHA, gloria: true, credo: false, prefacio: PREF.COMUM, comum: COMUM.PROPRIA }
   }],
   "12-18":[{
@@ -3205,7 +3205,7 @@ const SANTOS_FIXOS = {
       t:"Expectação do Parto de Nossa Senhora",
       rito:RITO.DUPLEX_MAJ, prec:PREC.FESTA_DUPLEX_MAJ,
       s:"Is 45. Rorate cæli desuper... Is 7,10-15 • Lc 1,26-38",
-      l:"/2025/12/18-dez-expectacao-do-parto-de-nossa.html",
+      l:"/2026/12/18-dez-expectacao-do-parto-de-nossa.html",
       p: { cor: COR.BRANCA, gloria: true, credo: true, prefacio: PREF.BVM, comum: COMUM.PROPRIA }
   }],
   "12-20":[{
@@ -3213,8 +3213,8 @@ const SANTOS_FIXOS = {
       t:"Vigília de S. Tomé, apóstolo",
       rito:null, prec:PREC.VIGILIA_COMUM,
       s:"Sl 51. Ego autem sicut oliva... Ef 2,19-22 • Jo 14,1-7",
-      l:"/2025/12/20-dez-vigilia-de-sao-tome.html",
-      p: { cor: COR.ROXA, gloria: false, credo: false, _gradual: "gradual", prefacio: PREF.COMUM, comum: "Missa da Vigília" }
+      l:"/2026/12/20-dez-vigilia-de-sao-tome.html",
+      p: { cor: COR.ROXA, gloria: false, credo: false, _gradual: "gradual", prefacio: PREF.COMUM, comum: "da Vigília" }
   }],
   "12-21":[{
       id:"s-tome-apostolo",
@@ -3229,7 +3229,7 @@ const SANTOS_FIXOS = {
       t:"Vigília do Natal",
       rito:RITO.SEMIDUPLEX, prec:PREC.VIGILIA_MAIOR,
       s:"Ex 16. Hodie scietis quia veniet Dominus... Rm 1,1-6 • Mt 1,18-21",
-      l:"/2024/12/liturgia-diaria-24-dez-vigilia-do-natal.html",
+      l:"/2026/12/24-dez-vigilia-do-natal.html",
       p: { cor: COR.ROXA, gloria: false, credo: false, prefacio: PREF.COMUM, comum: COMUM.PROPRIA }
   }],
   "12-25":[{
@@ -3237,7 +3237,7 @@ const SANTOS_FIXOS = {
       t:"Natal de Nosso Senhor Jesus Cristo (com Oitava)",
       rito:RITO.DUPLEX_I, prec:PREC.FESTA_I_CLASSE,
       s:"Is 9. Puer natus est nobis... Hb 1,1-12 • Jo 1,1-14",
-      l:"/2025/12/25-dez-natividade-de-nosso-senhor-jesus.html",
+      l:"/2026/12/25-dez-natividade-de-nosso-senhor-jesus.html",
       p: { cor: COR.BRANCA, gloria: true, credo: true, prefacio: PREF.NATAL, communicantes: "natal", comum: COMUM.PROPRIA, observacao: "3ª Missa (do Dia) · Genuflexão no Et incarnatus est · Últ. Evang.: Epifania (Mt 2,1-12)" },
       missasExtras: [
           {
@@ -3246,7 +3246,7 @@ const SANTOS_FIXOS = {
               badge:"1ª Missa",
               t:"Missa da Noite (Meia-noite)",
               s:"Sl 2. Dóminus dixit ad me... Tt 2,11-15 • Lc 2,1-14",
-              l:"/2025/12/25-dez-natividade-de-nosso-senhor-jesus.html",
+              l:"/2026/12/natividade-de-nosso-senhor-jesus-cristo.html",
               p: { cor: COR.BRANCA }
           },
           {
@@ -3255,13 +3255,13 @@ const SANTOS_FIXOS = {
               badge:"2ª Missa",
               t:"Missa da Aurora",
               s:"Is 9. Lux fulgébit super nos... Tt 3,4-7 • Lc 2,15-20",
-              l:"/2025/12/25-dez-natividade-de-nosso-senhor-jesus.html",
+              l:"/2026/12/natividade-de-nosso-senhor-jesus-cristo_0678319483.html",
               comemoracoes: [
                   {
                       id:"santa-anastacia",
                       t:"Santa Anastásia, mártir",
                       s:"Sl 118. Me exspectavérunt peccatóres... Eclo 51,1-8; 12 • Mt 13,44-52",
-                      l:"/2025/12/santa-anastasia-martir-25-de-dezembro.html",
+                      l:"/2026/12/santa-anastasia-martir-25-de-dezembro.html",
                       p: { cor: COR.VERMELHA }
                   }
               ],
@@ -3467,8 +3467,8 @@ function prepararMotorLiturgico(anoParaCalcular) {
         "sagrado-coracao": "/2025/06/27-junho-festa-do-sagrado-coracao-de.html",
         "dom-advento-1": "/2026/11/i-domingo-do-advento.html",
         "dom-advento-2": "/2025/12/07-dez-ii-domingo-do-advento.html",
-        "dom-advento-3": "/2024/12/liturgia-diaria-iii-domingo-do-advento.html",
-        "dom-advento-4": "/2024/12/liturgia-diaria-22-dez.html"
+        "dom-advento-3": "/2026/12/iii-domingo-do-advento-gaudete.html",
+        "dom-advento-4": "/2026/12/iv-domingo-do-advento.html"
     };
 
     addM(dP(-63),{id:"dom-septuagesima", t:"Domingo da Septuagésima", rito:RITO.SEMIDUPLEX, prec:PREC.DOMINGO_II_CLASSE, s:"Sl 17. Circumdederunt me gemitus mortis... 1 Co 9,24-27; 10,1-5 • Mt 20,1-16", l:"/2025/02/liturgia-diaria-16-fev-domingo-da.html", dom:true, p: { cor: COR.ROXA, gloria: false, credo: true, prefacio: PREF.TRINDADE }});
@@ -3714,9 +3714,9 @@ function prepararMotorLiturgico(anoParaCalcular) {
         addM(new Date(anoState.epochSexSet), {id:"temporas-setembro-sex", t:"Sexta-feira das Têmporas de Setembro", prec:PREC.FERIA_MAIOR, s:"Sl 104. Lætetur cor quærentium Dominum... Os 14,2-10 • Lc 7,36-50", l:"", p: { cor: COR.ROXA, gloria: false, credo: false, prefacio: PREF.COMUM, observacao: "Têmporas" }});
         addM(new Date(anoState.epochSabSet), {id:"temporas-setembro-sab", t:"Sábado das Têmporas de Setembro", prec:PREC.FERIA_MAIOR, s:"Sl 94. Venite, adoremus Deum... Lv 23,26-32; Hb 9,2-12 • Lc 13,6-17", l:"", p: { cor: COR.ROXA, gloria: false, credo: false, flectamus: true, prefacio: PREF.COMUM, observacao: "Têmporas · 6 Lições" }});
     }
-    addM(new Date(anoState.epochQuaAdv), {id:"temporas-advento-qua", t:"Quarta-feira das Têmporas do Advento", prec:PREC.FERIA_MAIOR, s:"Is 45. Rorate cæli desuper... Is 7,10-15 • Lc 1,26-38", l:"/2025/12/17-dez-quarta-feira-das-temporas-do.html", p: { cor: COR.ROXA, gloria: false, credo: false, flectamus: true, prefacio: PREF.COMUM, observacao: "Têmporas" }});
-    addM(new Date(anoState.epochSexAdv), {id:"temporas-advento-sex", t:"Sexta-feira das Têmporas do Advento", prec:PREC.FERIA_MAIOR, s:"Sl 118. Prope es tu, Domine... Is 11,1-5 • Lc 1,39-47", l:"/2025/12/19-dez-sexta-feira-das-temporas-do.html", p: { cor: COR.ROXA, gloria: false, credo: false, prefacio: PREF.COMUM, observacao: "Têmporas" }});
-    addM(new Date(anoState.epochSabAdv), {id:"temporas-advento-sab", t:"Sábado das Têmporas do Advento", prec:PREC.FERIA_MAIOR, s:"Sl 79. Veni, et ostende nobis faciem tuam... Is 19,20-22; 2Ts 2,1-8 • Lc 3,1-6", l:"/2025/12/20-dez-sabado-das-temporas-do-advento.html", p: { cor: COR.ROXA, gloria: false, credo: false, flectamus: true, prefacio: PREF.COMUM, observacao: "Têmporas · 7 Lições" }});
+    addM(new Date(anoState.epochQuaAdv), {id:"temporas-advento-qua", t:"Quarta-feira das Têmporas do Advento", prec:PREC.FERIA_MAIOR, s:"Is 45. Rorate cæli desuper... Is 7,10-15 • Lc 1,26-38", l:"/2026/12/quarta-feira-das-temporas-do-advento.html", p: { cor: COR.ROXA, gloria: false, credo: false, flectamus: true, prefacio: PREF.COMUM, observacao: "Têmporas" }});
+    addM(new Date(anoState.epochSexAdv), {id:"temporas-advento-sex", t:"Sexta-feira das Têmporas do Advento", prec:PREC.FERIA_MAIOR, s:"Sl 118. Prope es tu, Domine... Is 11,1-5 • Lc 1,39-47", l:"/2026/12/sexta-feira-das-temporas-do-advento.html", p: { cor: COR.ROXA, gloria: false, credo: false, prefacio: PREF.COMUM, observacao: "Têmporas" }});
+    addM(new Date(anoState.epochSabAdv), {id:"temporas-advento-sab", t:"Sábado das Têmporas do Advento", prec:PREC.FERIA_MAIOR, s:"Sl 79. Veni, et ostende nobis faciem tuam... Is 19,20-22; 2Ts 2,1-8 • Lc 3,1-6", l:"/2026/12/sabado-das-temporas-do-advento.html", p: { cor: COR.ROXA, gloria: false, credo: false, flectamus: true, prefacio: PREF.COMUM, observacao: "Têmporas · 7 Lições" }});
 
     let achouNome = false;
     for (let d = 2; d <= 5; d++) {
