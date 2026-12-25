@@ -51,5 +51,6 @@ const LINKS = {
   "natal-do-senhor": {
     "url": "/2026/12/25-dez-natividade-de-nosso-senhor-jesus.html",
     "liberar_em": "2026-12-25"
-  }
+  },
+  "santa-anastacia": "/2026/12/santa-anastasia-martir-25-de-dezembro.html"
 };
