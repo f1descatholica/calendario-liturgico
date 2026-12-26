@@ -4,5 +4,9 @@ const LINKS = {
   "s-joao-apostolo-evangelista": {
     "url": "/2026/12/27-dez-s-joao-apostolo-e-evangelista.html",
     "liberar_em": "2026-12-27"
+  },
+  "dom-oitava-natal": {
+    "url": "/2026/12/domingo-na-oitava-de-natal.html",
+    "liberar_em": "2026-12-28"
   }
 };
