@@ -8,5 +8,9 @@ const LINKS = {
   "dom-oitava-natal": {
     "url": "/2026/12/domingo-na-oitava-de-natal.html",
     "liberar_em": "2026-12-27"
+  },
+  "santos-inocentes": {
+    "url": "/2026/12/28-dez-os-santos-inocentes-martires.html",
+    "liberar_em": "2026-12-28"
   }
 };
