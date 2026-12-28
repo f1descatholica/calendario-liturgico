@@ -12,5 +12,6 @@ const LINKS = {
   "santos-inocentes": {
     "url": "/2026/12/28-dez-os-santos-inocentes-martires.html",
     "liberar_em": "2026-12-28"
-  }
+  },
+  "s-tome-apostolo": "/2026/12/21-dez-s-tome-apostolo.html"
 };
