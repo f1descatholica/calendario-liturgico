@@ -896,6 +896,13 @@ const SANTOS_FIXOS = {
       s:"Gl 6. Nos autem gloriari oportet... Fl 2,5-11 • Jo 3,1-15",
       l:"/2025/05/03-maio-invencao-da-santa-cruz.html",
       p: { cor: COR.VERMELHA, gloria: true, credo: true, prefacio: PREF.CRUZ, comum: COMUM.PROPRIA }
+  }, {
+      id:"ss-alexandre-evencio-teodulo",
+      t:"Ss. Alexandre I, papa, Evêncio e Teódulo, mártires (e S. Juvenal, bispo e conf.)",
+      rito:RITO.SIMPLEX, prec:PREC.FESTA_SIMPLEX,
+      s:"Sl 144. Sancti tui... Sb 5,1-5 • Jo 15,1-7",
+      l:"",
+      p: { cor: COR.VERMELHA, gloria: true, credo: false, prefacio: PREF.PASCAL, comum: COMUM.MART_N_TP, orProprias: true }
   }],
   "5-4": [{
       id:"santa-monica",
@@ -1231,7 +1238,7 @@ const SANTOS_FIXOS = {
   }],
   "6-12":[{
       id:"s-joao-sao-facundo",
-      t:"S. João de S. Facundo, confessor",
+      t:"S. João de S. Facundo (João de Sahagún), confessor",
       rito:RITO.DUPLEX, prec:PREC.FESTA_DUPLEX,
       s:"Sl 36. Os justi meditabitur sapientiam... Eclo 31,8-11 • Lc 12,35-40",
       l:"/2026/06/12-junho-sao-joao-de-sao-facundo.html",
