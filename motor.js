@@ -3303,7 +3303,7 @@ const SANTOS_FIXOS = {
       t:"Santos Inocentes, mártires",
       rito:RITO.DUPLEX_II, prec:PREC.FESTA_II_CLASSE,
       s:"Sl 8. Ex ore infantium Deus... Ap 14,1-5 • Mt 2,13-18",
-      l:"/2024/12/liturgia-diaria-28-dez-os-S.s.html",
+      l:"/2024/12/liturgia-diaria-28-dez-os-santos.html",
       p: { cor: COR.ROXA, gloria: false, credo: true, prefacio: PREF.NATAL, communicantes: "natal", comum: COMUM.PROPRIA }
   }, {
       id:"na-oitava-natal-3",
@@ -3375,8 +3375,8 @@ function prepararMotorLiturgico(anoParaCalcular) {
     if (SANTOS_FIXOS["12-28"]) {
         const inocentes = SANTOS_FIXOS["12-28"].find(i => i.t.includes("Inocentes"));
         if (inocentes) {
-            if (dataInocentes.getDay() === 0) { inocentes.p.gloria = true; inocentes.p.cor = COR.VERMELHA; inocentes.p.credo = true; }
-            else { inocentes.p.gloria = false; inocentes.p.cor = COR.ROXA; inocentes.p.credo = false; }
+            if (dataInocentes.getDay() === 0) { inocentes.p.gloria = true; inocentes.p.cor = COR.VERMELHA; inocentes.p.credo = true; inocentes.p._gradual = "gradual_aleluia"; }
+            else { inocentes.p.gloria = false; inocentes.p.cor = COR.ROXA; inocentes.p.credo = false; inocentes.p._gradual = "gradual_trato"; }
         }
     }
 
