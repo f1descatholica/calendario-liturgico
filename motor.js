@@ -89,6 +89,16 @@ const SANTOS_FIXOS = {
       s:"Sl 118. Sedérunt príncipes... At 6,8-10; 7,54-59 • Mt 23,34-39",
       l:"/2025/01/liturgia-diaria-02-jan-oitava-de-santo.html",
       p: { cor: COR.VERMELHA, gloria: true, credo: false, prefacio: PREF.NATAL, comum: COMUM.PROPRIA }
+  }, {
+      id:"oitava-sao-joao-1-2",
+      linkPai:"s-joao-apostolo-evangelista",
+      t:"Na Oitava de S. João",
+      rito:RITO.SIMPLEX, prec:PREC.INFRA_OCTAVAM, isInfraSimples:true
+  }, {
+      id:"oitava-santos-inocentes-1-2",
+      linkPai:"santos-inocentes",
+      t:"Na Oitava dos Santos Inocentes",
+      rito:RITO.SIMPLEX, prec:PREC.INFRA_OCTAVAM, isInfraSimples:true
   }],
   "1-3": [{
       id:"oitava-sao-joao-evangelista",
@@ -3296,6 +3306,11 @@ const SANTOS_FIXOS = {
       t:"Na Oitava do Natal",
       rito:RITO.SEMIDUPLEX, prec:PREC.INFRA_OCTAVAM_PRIV_3_ORDEM,
       p: { cor: COR.BRANCA, gloria: true, credo: true, prefacio: PREF.NATAL, communicantes: "natal" }
+  }, {
+      id:"oitava-santo-estevao-27",
+      linkPai:"santo-estevao-protomartir",
+      t:"Na Oitava de S. Estêvão",
+      rito:RITO.SIMPLEX, prec:PREC.INFRA_OCTAVAM, isInfraSimples:true
   }],
 "12-28":[{
       // [LOCKED-RITO] Cor base Roxa (na semana). Fica Vermelho e com Glória só se cair no domingo (via script dinâmico).
@@ -3303,7 +3318,7 @@ const SANTOS_FIXOS = {
       t:"Santos Inocentes, mártires",
       rito:RITO.DUPLEX_II, prec:PREC.FESTA_II_CLASSE,
       s:"Sl 8. Ex ore infantium Deus... Ap 14,1-5 • Mt 2,13-18",
-      l:"/2024/12/liturgia-diaria-28-dez-os-santos.html",
+      l:"/2024/12/liturgia-diaria-28-dez-os-S.s.html",
       p: { cor: COR.ROXA, gloria: false, credo: true, prefacio: PREF.NATAL, communicantes: "natal", comum: COMUM.PROPRIA }
   }, {
       id:"na-oitava-natal-3",
@@ -3311,6 +3326,16 @@ const SANTOS_FIXOS = {
       t:"Na Oitava do Natal",
       rito:RITO.SEMIDUPLEX, prec:PREC.INFRA_OCTAVAM_PRIV_3_ORDEM,
       p: { cor: COR.BRANCA, gloria: true, credo: true, prefacio: PREF.NATAL, communicantes: "natal" }
+  }, {
+      id:"oitava-santo-estevao-28",
+      linkPai:"santo-estevao-protomartir",
+      t:"Na Oitava de S. Estêvão",
+      rito:RITO.SIMPLEX, prec:PREC.INFRA_OCTAVAM, isInfraSimples:true
+  }, {
+      id:"oitava-sao-joao-28",
+      linkPai:"s-joao-apostolo-evangelista",
+      t:"Na Oitava de S. João",
+      rito:RITO.SIMPLEX, prec:PREC.INFRA_OCTAVAM, isInfraSimples:true
   }],
   "12-29":[{
       id:"s-tomas-becket",
@@ -3325,6 +3350,21 @@ const SANTOS_FIXOS = {
       t:"Na Oitava do Natal",
       rito:RITO.SEMIDUPLEX, prec:PREC.INFRA_OCTAVAM_PRIV_3_ORDEM,
       p: { cor: COR.BRANCA, gloria: true, credo: true, prefacio: PREF.NATAL, communicantes: "natal" }
+  }, {
+      id:"oitava-santo-estevao-29",
+      linkPai:"santo-estevao-protomartir",
+      t:"Na Oitava de S. Estêvão",
+      rito:RITO.SIMPLEX, prec:PREC.INFRA_OCTAVAM, isInfraSimples:true
+  }, {
+      id:"oitava-sao-joao-29",
+      linkPai:"s-joao-apostolo-evangelista",
+      t:"Na Oitava de S. João",
+      rito:RITO.SIMPLEX, prec:PREC.INFRA_OCTAVAM, isInfraSimples:true
+  }, {
+      id:"oitava-santos-inocentes-29",
+      linkPai:"santos-inocentes",
+      t:"Na Oitava dos Santos Inocentes",
+      rito:RITO.SIMPLEX, prec:PREC.INFRA_OCTAVAM, isInfraSimples:true
   }],
   "12-30":[{
       id:"oitava-natal-sexto-dia",
@@ -3333,6 +3373,21 @@ const SANTOS_FIXOS = {
       s:"Is 9. Puer natus est nobis... Tt 3,4-7 • Lc 2,15-20",
       l:"/2025/12/30-dez-sexto-dia-da-oitava-de-natal.html",
       p: { cor: COR.BRANCA, gloria: true, credo: true, prefacio: PREF.NATAL, communicantes: "natal", comum: "da Oitava" }
+  }, {
+      id:"oitava-santo-estevao-30",
+      linkPai:"santo-estevao-protomartir",
+      t:"Na Oitava de S. Estêvão",
+      rito:RITO.SIMPLEX, prec:PREC.INFRA_OCTAVAM, isInfraSimples:true
+  }, {
+      id:"oitava-sao-joao-30",
+      linkPai:"s-joao-apostolo-evangelista",
+      t:"Na Oitava de S. João",
+      rito:RITO.SIMPLEX, prec:PREC.INFRA_OCTAVAM, isInfraSimples:true
+  }, {
+      id:"oitava-santos-inocentes-30",
+      linkPai:"santos-inocentes",
+      t:"Na Oitava dos Santos Inocentes",
+      rito:RITO.SIMPLEX, prec:PREC.INFRA_OCTAVAM, isInfraSimples:true
   }],
   "12-31":[{
       id:"s-silvestre-i-papa",
@@ -3347,6 +3402,21 @@ const SANTOS_FIXOS = {
       t:"Na Oitava do Natal",
       rito:RITO.SEMIDUPLEX, prec:PREC.INFRA_OCTAVAM_PRIV_3_ORDEM,
       p: { cor: COR.BRANCA, gloria: true, credo: true, prefacio: PREF.NATAL, communicantes: "natal" }
+  }, {
+      id:"oitava-santo-estevao-31",
+      linkPai:"santo-estevao-protomartir",
+      t:"Na Oitava de S. Estêvão",
+      rito:RITO.SIMPLEX, prec:PREC.INFRA_OCTAVAM, isInfraSimples:true
+  }, {
+      id:"oitava-sao-joao-31",
+      linkPai:"s-joao-apostolo-evangelista",
+      t:"Na Oitava de S. João",
+      rito:RITO.SIMPLEX, prec:PREC.INFRA_OCTAVAM, isInfraSimples:true
+  }, {
+      id:"oitava-santos-inocentes-31",
+      linkPai:"santos-inocentes",
+      t:"Na Oitava dos Santos Inocentes",
+      rito:RITO.SIMPLEX, prec:PREC.INFRA_OCTAVAM, isInfraSimples:true
   }],
 };
 
@@ -3840,6 +3910,7 @@ function calcularDiaLiturgico(itens) {
                 if (!isFeriaMaior && iTipo !== TIPO.DOMINGO) { if (iTipo === TIPO.OITAVA || iPrec === PREC.SABADO_BVM) omitido = true; }
             } else if (pPrec === PREC.FESTA_II_CLASSE) {
                 if (iPrec === PREC.SABADO_BVM) omitido = true;
+                if (principal.id === "nome-jesus" && item.isInfraSimples) omitido = true;
             } else if (pPrec === PREC.DOMINGO_II_CLASSE) {
                 if (!isFeriaMaior && iPrec < PREC.INFRA_OCTAVAM && iTipo !== TIPO.DOMINGO) omitido = true;
                 if (iPrec === PREC.SABADO_BVM) omitido = true;
@@ -3848,7 +3919,6 @@ function calcularDiaLiturgico(itens) {
                 if (iPrec === PREC.SABADO_BVM) omitido = true;
             } else if (pPrec === PREC.INFRA_OCTAVAM_PRIV_3_ORDEM) {
                 if (iPrec === PREC.FESTA_SEMIDUPLEX && iTipo !== TIPO.DOMINGO) omitido = true;
-                if (iPrec === PREC.INFRA_OCTAVAM && iTipo !== TIPO.DOMINGO) omitido = true;
                 if (iPrec === PREC.SABADO_BVM) omitido = true;
             } else if (pPrec >= PREC.FESTA_SEMIDUPLEX) {
                 if (iPrec === PREC.SABADO_BVM) omitido = true;
