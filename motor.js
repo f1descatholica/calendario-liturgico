@@ -573,7 +573,7 @@ const SANTOS_FIXOS = {
       id:"s-gabriel-virgem-dolorosa",
       t:"S. Gabriel da Virgem Dolorosa, confessor",
       rito:RITO.DUPLEX, prec:PREC.FESTA_DUPLEX,
-      s:"Eclo 11. Oculus Dei respéxit illum in bono... 1 Jo 2,14-17 • Mc 10,13-16",
+      s:"Eclo 11. Oculus Dei respéxit illum in bono... 1 Jo 2,14-17 • Mc 10,13-21",
       l:"/2025/02/liturgia-diaria-27-fev-s-gabriel-da.html",
       p: { cor: COR.BRANCA, gloria: true, credo: false, prefacio: PREF.COMUM, comum: COMUM.PROPRIA, orProprias: true }
   }],
@@ -1653,7 +1653,7 @@ const SANTOS_FIXOS = {
       rito:RITO.SEMIDUPLEX, prec:PREC.FESTA_SEMIDUPLEX,
       s:"Sl 36. Os justi meditabitur sapientiam... 1 Tm 6,11-12 • Mt 19,27-29",
       l:"/2025/07/17-julho-santo-aleixo-confessor.html",
-      p: { cor: COR.BRANCA, gloria: true, credo: false, prefacio: PREF.COMUM, comum: COMUM.PROPRIA }
+      p: { cor: COR.BRANCA, gloria: true, credo: false, prefacio: PREF.COMUM, comum: COMUM.CONF_NPON }
   }],
   "7-18":[{
       id:"s-camilo-de-lellis",
@@ -1674,7 +1674,7 @@ const SANTOS_FIXOS = {
       id:"s-vicente-de-paulo",
       t:"S. Vicente de Paulo, confessor",
       rito:RITO.DUPLEX, prec:PREC.FESTA_DUPLEX,
-      s:"Sl 91. Justus ut palma florebit... 1 Co 4,9-14 • Lc 12,32-34",
+      s:"Sl 91. Justus ut palma florebit... 1 Co 4,9-14 • Lc 10,1-9",
       l:"/2025/07/19-julho-s-vicente-de-paulo-confessor.html",
       p: { cor: COR.BRANCA, gloria: true, credo: false, prefacio: PREF.COMUM, comum: COMUM.PROPRIA }
   }],
@@ -1682,7 +1682,7 @@ const SANTOS_FIXOS = {
       id:"s-jeronimo-emiliani",
       t:"S. Jerônimo Emiliani, confessor",
       rito:RITO.DUPLEX, prec:PREC.FESTA_DUPLEX,
-      s:"Sl 36. Os justi meditabitur sapientiam... Is 58,7-11 • Mt 19,13-21",
+      s:"Lm 2,11. Effúsum est in terra jecur meum... Is 58,7-11 • Mt 19,13-21",
       l:"/2026/07/20-julho-s-jeronimo-emiliani-confessor.html",
       p: { cor: COR.BRANCA, gloria: true, credo: false, prefacio: PREF.COMUM, comum: COMUM.PROPRIA }
   }, {
