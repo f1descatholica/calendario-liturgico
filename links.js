@@ -17,5 +17,9 @@ const LINKS = {
   "s-tomas-becket": {
     "url": "/2026/12/29-dez-s-tomas-becket-bispo-e-martir.html",
     "liberar_em": "2026-12-29"
+  },
+  "s-silvestre-i-papa": {
+    "url": "/2026/12/31-dez-s-silvestre-i-papa-e-confessor.html",
+    "liberar_em": "2026-12-31"
   }
 };
