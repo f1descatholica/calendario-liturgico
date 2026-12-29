@@ -4145,7 +4145,7 @@ function calcularRubricas(base, t, ano, prec) {
     const isTemporasSet = anoState.epochQuaSet && isFeriaOuVigilia && (t === anoState.epochQuaSet || t === anoState.epochSexSet || t === anoState.epochSabSet);
     const isVigiliaSemAleluia = (prec === PREC.VIGILIA_COMUM || prec === PREC.VIGILIA_MAIOR) && !(dataT.getMonth() === 0 && dataT.getDate() === 5);
     const isSemAleluia = r.prefacio === PREF.DEFUNTOS || isTemporasSet || isVigiliaSemAleluia;
-    r._gradual = r._gradual || (t === anoState.epochQuintaSanta ? "gradual" : (t === anoState.epochSabadoSanto ? "aleluia_trato" : (emSeptuagesima ? (r.tratoproprio ? "trato_proprio" : "trato") : (emAdvento ? (isFeriaOuVigilia ? "gradual" : "aleluia") : (t === dP(48).getTime() ? "trato" : (emPascoa ? "duplo" : (isSemAleluia ? "gradual" : "gradual_aleluia")))))));
+    r._gradual = r._gradual || (t === anoState.epochQuintaSanta ? "gradual" : (t === anoState.epochSabadoSanto ? "aleluia_trato" : (emSeptuagesima ? (r.tratoproprio ? "trato_proprio" : "trato") : (emAdvento ? (isFeriaOuVigilia ? "gradual" : "gradual_aleluia") : (t === dP(48).getTime() ? "trato" : (emPascoa ? "duplo" : (isSemAleluia ? "gradual" : "gradual_aleluia")))))));
     if (!PREFACIOS_PROPRIOS.has(r.prefacio) && prefacioBase === PREF.COMUM) {
         if (emCinzas) r.prefacio = PREF.QUARESMA; if (emPascoa) r.prefacio = PREF.PASCAL; if (t === anoState.epochAscensao || (t > anoState.epochAscensao && t < dP(48).getTime())) r.prefacio = PREF.ASCENSAO; if (t >= anoState.epochPentecostes && t < anoState.epochFimOitPent) r.prefacio = PREF.PENTECOSTES;
     }
