@@ -3228,7 +3228,7 @@ const SANTOS_FIXOS = {
       t:"S. Tomé, apóstolo",
       rito:RITO.DUPLEX_II, prec:PREC.FESTA_II_CLASSE,
       s:"Sl 138. Mihi autem nimis honorati sunt amici tui Deus... Ef 2,19-22 • Jo 20,24-29",
-      l:"/2024/12/liturgia-diaria-21-dez-sao-tome-apostolo.html",
+      l:"/2026/12/21-dez-s-tome-apostolo.html",
       p: { cor: COR.VERMELHA, gloria: true, credo: true, prefacio: PREF.APOSTOLOS, comum: COMUM.PROPRIA }
   }],
   "12-24":[{
@@ -3281,7 +3281,7 @@ const SANTOS_FIXOS = {
       t:"Santo Estêvão, protomártir",
       rito:RITO.DUPLEX_II, prec:PREC.FESTA_II_CLASSE,
       s:"Sl 118. Sederunt principes... At 6,8-10; 7,54-59 • Mt 23,34-39",
-      l:"/2025/12/26-dez-s-estevao-protomartir.html",
+      l:"/2026/12/26-dez-s-estevao-protomartir.html",
       p: { cor: COR.VERMELHA, gloria: true, credo: true, prefacio: PREF.NATAL, communicantes: "natal", comum: COMUM.PROPRIA }
   }, {
       id:"na-oitava-natal-1",
@@ -3295,7 +3295,7 @@ const SANTOS_FIXOS = {
       t:"S. João, apóstolo e evangelista",
       rito:RITO.DUPLEX_II, prec:PREC.FESTA_II_CLASSE,
       s:"Eclo 15. In medio Ecclesiæ aperuit os ejus... Eclo 15,1-6 • Jo 21,19-24",
-      l:"/2024/12/liturgia-diaria-27-dez-sao-joao.html",
+      l:"/2026/12/27-dez-s-joao-apostolo-e-evangelista.html",
       p: { cor: COR.BRANCA, gloria: true, credo: true, prefacio: PREF.NATAL, communicantes: "natal", comum: COMUM.PROPRIA }
   }, {
       id:"na-oitava-natal-2",
@@ -3310,7 +3310,7 @@ const SANTOS_FIXOS = {
       t:"Santos Inocentes, mártires",
       rito:RITO.DUPLEX_II, prec:PREC.FESTA_II_CLASSE,
       s:"Sl 8. Ex ore infantium Deus... Ap 14,1-5 • Mt 2,13-18",
-      l:"/2024/12/liturgia-diaria-28-dez-os-S.s.html",
+      l:"/2026/12/28-dez-os-santos-inocentes-martires.html",
       p: { cor: COR.ROXA, gloria: false, credo: true, prefacio: PREF.NATAL, communicantes: "natal", comum: COMUM.PROPRIA }
   }, {
       id:"na-oitava-natal-3",
@@ -3324,7 +3324,7 @@ const SANTOS_FIXOS = {
       t:"S. Tomás Becket, bispo e mártir",
       rito:RITO.DUPLEX, prec:PREC.FESTA_DUPLEX,
       s:"Liturgia. Gaudeamus omnes in Domino... Hb 5,1-6 • Jo 10,11-16",
-      l:"/2025/12/29-dez-s-tomas-becket-bispo-e-martir.html",
+      l:"/2026/12/29-dez-s-tomas-becket-bispo-e-martir.html",
       p: { cor: COR.VERMELHA, gloria: true, credo: true, prefacio: PREF.NATAL, communicantes: "natal", comum: COMUM.PROPRIA }
   }, {
       id:"na-oitava-natal-4",
@@ -3335,19 +3335,19 @@ const SANTOS_FIXOS = {
   }],
   "12-30":[{
       id:"oitava-natal-sexto-dia",
+      linkPai:"dom-oitava-natal",
       t:"Na Oitava do Natal",
       rito:RITO.SEMIDUPLEX, prec:PREC.INFRA_OCTAVAM_PRIV_3_ORDEM,
-      s:"Is 9. Puer natus est nobis... Tt 3,4-7 • Lc 2,15-20",
-      l:"/2025/12/30-dez-sexto-dia-da-oitava-de-natal.html",
-      p: { cor: COR.BRANCA, gloria: true, credo: true, prefacio: PREF.NATAL, communicantes: "natal", comum: "da Oitava" }
+      s:"Sb 18. Dum médium siléntium tenérent ómnia... Gl 4,1-7 • Lc 2,33-40",
+      p: { cor: COR.BRANCA, gloria: true, credo: true, prefacio: PREF.NATAL, communicantes: "natal", comum: "do Domingo na Oitava" }
   }],
   "12-31":[{
       id:"s-silvestre-i-papa",
       t:"S. Silvestre I, papa e confessor",
       rito:RITO.DUPLEX, prec:PREC.FESTA_DUPLEX,
-      s:"Jo 21. Si díligis me... 2 Tm 4,1-8 • Lc 12,35-40",
-      l:"/2024/12/liturgia-diaria-31-dez-vii-dia-da.html",
-      p: { cor: COR.BRANCA, gloria: true, credo: true, prefacio: PREF.NATAL, communicantes: "natal", comum: COMUM.PROPRIA }
+      s:"Jo 21. Si díligis me... 1 Pd 5,1-4; 5,10-11 • Mt 16,13-19",
+      l:"/2026/12/31-dez-s-silvestre-i-papa-e-confessor.html",
+      p: { cor: COR.BRANCA, gloria: true, credo: true, prefacio: PREF.NATAL, communicantes: "natal", comum: COMUM.SUM_PONT }
   }, {
       id:"na-oitava-natal-5",
       linkPai:"natal-do-senhor",
@@ -3746,11 +3746,11 @@ function prepararMotorLiturgico(anoParaCalcular) {
     let achouDomNatal = false;
     for (let d = 26; d <= 31; d++) {
         if (new Date(anoState.ano, 11, d).getDay() === 0) {
-            addM(new Date(anoState.ano, 11, d), {id:"dom-oitava-natal", t:"Domingo na Oitava do Natal", rito:RITO.SEMIDUPLEX, prec:PREC.DOMINGO_COMUM, s:"Sb 18. Dum medium silentium tenerent omnia... Gl 4,1-7 • Lc 2,33-40", l:"/2024/12/liturgia-diaria-domingo-dentro-da.html", dom:true, p: { cor: COR.BRANCA, gloria: true, credo: true, prefacio: PREF.NATAL, communicantes: "natal" }});
+            addM(new Date(anoState.ano, 11, d), {id:"dom-oitava-natal", t:"Domingo na Oitava do Natal", rito:RITO.SEMIDUPLEX, prec:PREC.DOMINGO_COMUM, s:"Sb 18. Dum medium silentium tenerent omnia... Gl 4,1-7 • Lc 2,33-40", l:"/2026/12/domingo-na-oitava-de-natal.html", dom:true, p: { cor: COR.BRANCA, gloria: true, credo: true, prefacio: PREF.NATAL, communicantes: "natal" }});
             achouDomNatal = true; break;
         }
     }
-    if (!achouDomNatal) addM(new Date(anoState.ano, 11, 30), {id:"dom-oitava-natal", t:"Missa do Domingo na Oitava do Natal", rito:RITO.SEMIDUPLEX, prec:PREC.DOMINGO_COMUM, s:"Sb 18. Dum medium silentium tenerent omnia... Gl 4,1-7 • Lc 2,33-40", l:"/2024/12/liturgia-diaria-domingo-dentro-da.html", dom:true, p: { cor: COR.BRANCA, gloria: true, credo: true, prefacio: PREF.NATAL, communicantes: "natal" }});
+    if (!achouDomNatal) addM(new Date(anoState.ano, 11, 30), {id:"dom-oitava-natal", t:"Missa do Domingo na Oitava do Natal", rito:RITO.SEMIDUPLEX, prec:PREC.DOMINGO_COMUM, s:"Sb 18. Dum medium silentium tenerent omnia... Gl 4,1-7 • Lc 2,33-40", l:"/2026/12/domingo-na-oitava-de-natal.html", dom:true, p: { cor: COR.BRANCA, gloria: true, credo: true, prefacio: PREF.NATAL, communicantes: "natal" }});
 	
 	
 	
