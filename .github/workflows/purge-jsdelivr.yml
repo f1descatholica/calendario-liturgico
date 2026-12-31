@@ -5,6 +5,7 @@ on:
     branches: [ main ]
     paths:
       - "motor.js"
+      - "links.js"
   workflow_dispatch:
 
 jobs:
@@ -14,7 +15,9 @@ jobs:
       - name: Aguardar sincronizacao com o jsDelivr
         run: sleep 90
 
-      - name: Limpar cache do motor.js no jsDelivr
+      - name: Limpar cache do motor.js e links.js no jsDelivr
         run: |
           curl -fsS "https://purge.jsdelivr.net/gh/f1descatholica/calendario-liturgico@main/motor.js"
+          echo ""
+          curl -fsS "https://purge.jsdelivr.net/gh/f1descatholica/calendario-liturgico@main/links.js"
           echo ""
