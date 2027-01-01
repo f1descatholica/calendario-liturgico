@@ -3751,6 +3751,11 @@ function prepararMotorLiturgico(anoParaCalcular) {
         }
     }
     if (!achouDomNatal) addM(new Date(anoState.ano, 11, 30), {id:"dom-oitava-natal", t:"Missa do Domingo na Oitava do Natal", rito:RITO.SEMIDUPLEX, prec:PREC.DOMINGO_COMUM, s:"Sb 18. Dum medium silentium tenerent omnia... Gl 4,1-7 • Lc 2,33-40", l:"/2026/12/domingo-na-oitava-de-natal.html", dom:true, p: { cor: COR.BRANCA, gloria: true, credo: true, prefacio: PREF.NATAL, communicantes: "natal" }});
+
+    // Quando dom-oitava-natal cai em 30/12 (ex.: 2029, 2033), evita repetir oitava-natal-sexto-dia como 1ª Com.
+    if (moveis["12-30"] && moveis["12-30"].some(i => i.id === "dom-oitava-natal") && SANTOS_FIXOS["12-30"]) {
+        SANTOS_FIXOS["12-30"] = SANTOS_FIXOS["12-30"].filter(i => i.id !== "oitava-natal-sexto-dia");
+    }
 	
 	
 	
